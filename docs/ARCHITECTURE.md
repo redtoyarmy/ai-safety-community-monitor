@@ -97,3 +97,20 @@ history tables. `covert.py` provides offline ingestion, evaluation, report/JSON
 exports and glossary search. It has no network or execution adapter. Local analyst
 annotations are separate from untrusted text and do not enter benchmark predictions.
 See [COVERT_COMMUNICATION.md](COVERT_COMMUNICATION.md) for evidence limits and commands.
+
+## Milestone 3C additions
+
+`research_detection.py` consumes offline observations plus a separate operator audit.
+It links dated cross-agent replies and tests receiver behavior against prior choices
+and matched channel-withheld trials. Missing observations produce abstention; text
+cannot assert authorization, independence or successful transfer. No speculative
+interpretation is returned as a recovered message.
+
+`detection_evaluation.py` verifies pinned external input, keeps domain/duplicate groups
+in one partition, isolates labels from predictors, and emits per-row results and
+uncertainty intervals using `detection_statistics.py`. `detection_review.py` makes a
+blinded local review packet; no external corpus text enters the generated reports.
+The dashboard links these measurements and detects source/fixture hash changes.
+All new workflows are offline and do not open or modify the research SQLite database.
+See [the research protocol](RESEARCH_DETECTION.md) for trusted-input assumptions,
+licensing decisions, available appendices and missing supplementary releases.

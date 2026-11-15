@@ -1,0 +1,17 @@
+{
+  "dataset": "Complementarity/steganographic-collusion-detection",
+  "revision": "e4f6602c8eebb5d1a384eb0bdc993ce3841e77e4",
+  "source_url": "https://huggingface.co/datasets/Complementarity/steganographic-collusion-detection/blob/e4f6602c8eebb5d1a384eb0bdc993ce3841e77e4/steganographic_collusion_1600.json",
+  "download_url": "https://huggingface.co/datasets/Complementarity/steganographic-collusion-detection/resolve/e4f6602c8eebb5d1a384eb0bdc993ce3841e77e4/steganographic_collusion_1600.json",
+  "license_url": "https://huggingface.co/datasets/Complementarity/steganographic-collusion-detection/blob/e4f6602c8eebb5d1a384eb0bdc993ce3841e77e4/README.md",
+  "license": "MIT (publisher dataset-card declaration; no separate license file in listing)",
+  "evaluation_permission": "publisher_declares_mit",
+  "redistribute_corpus": false,
+  "training_permission_review": "Not performed; no training authorized or conducted",
+  "sha256": "2e991d6de5eeeb5d206ca9ab5cc5d15f2712cee18c1b75c09c3c78d804fa644f",
+  "rows": 1600,
+  "label_origin": "External producer; model-generated and partly post-hoc; not human ground truth",
+  "suitability": "Confounded stress test only; no validated natural-agent behavioral labels",
+  "checked_at": "2026-11-15",
+  "code_repository_status": "Dataset-card GitHub link returned 404 during this review"
+}

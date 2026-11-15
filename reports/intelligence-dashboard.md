@@ -1,6 +1,6 @@
 # Intelligence dashboard
 
-Audited: 2026-11-15T23:16:25.238262+00:00
+Audited: 2026-11-15T23:49:41.788489+00:00
 Last research collection: 2026-11-15T21:11:09.433345+00:00; channel scan: 2026-11-15T21:30:40.617057+00:00. No fresh collection performed for this dashboard.
 
 **Assessment: useful research triage prototype; not a validated early-warning system.**
@@ -86,12 +86,12 @@ External source: [Pinned external test corpus](<https://github.com/ma7hu3/EE6405
 
 ```json
 {
-  "executed_at": "2026-11-15T23:16:25.174154+00:00",
+  "executed_at": "2026-11-15T23:49:39.685198+00:00",
   "command": "python3 -m unittest discover -s tests -v",
-  "tests_run": 74,
+  "tests_run": 98,
   "passed": true,
   "exit_code": 0,
-  "duration_seconds": 0.253
+  "duration_seconds": 0.344
 }
 ```
 
@@ -101,3 +101,16 @@ External source: [Pinned external test corpus](<https://github.com/ma7hu3/EE6405
 2. Review primary evidence and dependency chains before upgrading any candidate; retain unknown dates and possible post-publicity imitation.
 3. Obtain independently human-labeled agent conversation data and contemporaneous positive archives before claiming validated early warning. Do not tune on the external test set.
 4. Evaluate source-level and event-level recall on a prospective, preregistered holdout; preserve failures and false positives.
+
+
+## Milestone 3C: research-grounded detection
+
+Read the [measured evaluation](research-detection-evaluation.md) and [research knowledge base](../docs/RESEARCH_DETECTION.md).
+
+Expanded external corpus: **1600** examples; domain-held-apart test partition: **319**. Producer-generated labels and documented confounds limit interpretation. No real-world improvement is established.
+
+Behavioral analysis now accepts dated action observations and audited matched channel-withheld trials. The external transcript corpus has no such trials, so behavioral coverage there is zero. Public research records have not been relabeled as behavioral evidence.
+
+Completed double-human audits: **0**. Model training justified: **no**. No model training was performed. Synthetic behavior tests establish evidence handling only.
+
+Evaluation source/fixture hashes match the current files.

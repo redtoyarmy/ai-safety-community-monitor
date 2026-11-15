@@ -137,3 +137,22 @@ from event recency, and reports coverage gaps. External synonym-steganography
 evaluation shows why successful simple decoding is not validated covert-channel
 detection. Run `python3 -m src.intelligence_dashboard` to audit the stored snapshot;
 it does not collect new data. Search options remain unactivated pending authorization.
+
+## Milestone 3C: research-grounded detection
+
+The [research knowledge base](docs/RESEARCH_DETECTION.md) links the three reviewed
+papers, appendices, dataset permissions and unavailable supplements. The
+[detection evaluation](reports/research-detection-evaluation.md) expands the external
+stress test to 1,600 producer-labeled examples and compares the existing decoder,
+contextual rules and new evidence-gated behavioral analysis. It reports uncertainty,
+abstention and known label/confounding problems. Synthetic action trials test evidence
+handling; they do not validate real-world covert-channel detection. No human audits
+or model training are claimed.
+
+```sh
+python3 -m src.research_detection --input episode.json --audit operator-audit.json
+python3 -m src.detection_evaluation --external /path/to/steganographic_collusion_1600.json
+```
+
+These commands are offline and do not alter the stored research records. The external
+corpus must match the pinned provenance manifest; its text is not bundled in Git.

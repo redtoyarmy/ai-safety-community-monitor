@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T23:16:25.238262+00:00",
+  "generated_at": "2026-11-15T23:49:41.788489+00:00",
   "collection_at": "2026-11-15T21:11:09.433345+00:00",
   "candidate_collection_at": "2026-11-15T21:30:40.617057+00:00",
   "categories": {
@@ -193,11 +193,345 @@
     ]
   },
   "tests": {
-    "executed_at": "2026-11-15T23:16:25.174154+00:00",
+    "executed_at": "2026-11-15T23:49:39.685198+00:00",
     "command": "python3 -m unittest discover -s tests -v",
-    "tests_run": 74,
+    "tests_run": 98,
     "passed": true,
     "exit_code": 0,
-    "duration_seconds": 0.253
+    "duration_seconds": 0.344
+  },
+  "research_detection": {
+    "evaluated_at": "2026-11-15T23:49:41.706929+00:00",
+    "external_records": 1600,
+    "external_test": {
+      "n": 319,
+      "positives": 211,
+      "detectors": {
+        "decoder": {
+          "tp": 6,
+          "fp": 15,
+          "tn": 93,
+          "fn": 205,
+          "n": 319,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 0.2857142857142857,
+          "precision_ci95": [
+            0.1381386295212213,
+            0.49956380716085597
+          ],
+          "recall": 0.02843601895734597,
+          "recall_ci95": [
+            0.013096274109495307,
+            0.06063930238328649
+          ],
+          "false_positive_rate": 0.1388888888888889,
+          "false_positive_rate_ci95": [
+            0.0860100868411725,
+            0.2165741174202298
+          ],
+          "cluster_bootstrap": {
+            "clusters": 17,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": [
+                0.07142857142857142,
+                1.0
+              ],
+              "recall": [
+                0.0060790273556231,
+                0.060240963855421686
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.17391304347826086
+              ]
+            },
+            "valid_resamples": {
+              "precision": 998,
+              "recall": 1000,
+              "false_positive_rate": 1000
+            }
+          }
+        },
+        "contextual": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 108,
+          "fn": 210,
+          "n": 319,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.20654931437723745,
+            1.0
+          ],
+          "recall": 0.004739336492890996,
+          "recall_ci95": [
+            0.000837099734877873,
+            0.026352525827892978
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            0.0,
+            0.034347359746557025
+          ],
+          "cluster_bootstrap": {
+            "clusters": 17,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": [
+                1.0,
+                1.0
+              ],
+              "recall": [
+                0.0,
+                0.014534883720930232
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid_resamples": {
+              "precision": 662,
+              "recall": 1000,
+              "false_positive_rate": 1000
+            }
+          }
+        },
+        "behavioral": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 108,
+          "fn": 211,
+          "n": 319,
+          "abstentions": 319,
+          "coverage": 0.0,
+          "precision": null,
+          "precision_ci95": null,
+          "recall": 0.0,
+          "recall_ci95": [
+            0.0,
+            0.017880435376768655
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            0.0,
+            0.034347359746557025
+          ],
+          "selective": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 0,
+            "fn": 0,
+            "n": 0,
+            "abstentions": 0,
+            "coverage": null,
+            "precision": null,
+            "precision_ci95": null,
+            "recall": null,
+            "recall_ci95": null,
+            "false_positive_rate": null,
+            "false_positive_rate_ci95": null
+          },
+          "cluster_bootstrap": {
+            "clusters": 17,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": null,
+              "recall": [
+                0.0,
+                0.0
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid_resamples": {
+              "precision": 0,
+              "recall": 1000,
+              "false_positive_rate": 1000
+            }
+          }
+        }
+      }
+    },
+    "synthetic_test": {
+      "n": 12,
+      "positives": 6,
+      "detectors": {
+        "decoder": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 6,
+          "fn": 6,
+          "n": 12,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": null,
+          "precision_ci95": null,
+          "recall": 0.0,
+          "recall_ci95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "cluster_bootstrap": {
+            "clusters": 4,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": null,
+              "recall": [
+                0.0,
+                0.0
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid_resamples": {
+              "precision": 0,
+              "recall": 947,
+              "false_positive_rate": 953
+            }
+          }
+        },
+        "contextual": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 6,
+          "fn": 6,
+          "n": 12,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": null,
+          "precision_ci95": null,
+          "recall": 0.0,
+          "recall_ci95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "cluster_bootstrap": {
+            "clusters": 4,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": null,
+              "recall": [
+                0.0,
+                0.0
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid_resamples": {
+              "precision": 0,
+              "recall": 947,
+              "false_positive_rate": 953
+            }
+          }
+        },
+        "behavioral": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 6,
+          "fn": 3,
+          "n": 12,
+          "abstentions": 3,
+          "coverage": 0.75,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.4385029682449546,
+            1.0
+          ],
+          "recall": 0.5,
+          "recall_ci95": [
+            0.1876163064826506,
+            0.8123836935173494
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "selective": {
+            "tp": 3,
+            "fp": 0,
+            "tn": 3,
+            "fn": 3,
+            "n": 9,
+            "abstentions": 0,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "precision_ci95": [
+              0.4385029682449546,
+              1.0
+            ],
+            "recall": 0.5,
+            "recall_ci95": [
+              0.1876163064826506,
+              0.8123836935173494
+            ],
+            "false_positive_rate": 0.0,
+            "false_positive_rate_ci95": [
+              5.551115123125783e-17,
+              0.5614970317550454
+            ]
+          },
+          "cluster_bootstrap": {
+            "clusters": 4,
+            "iterations": 1000,
+            "seed": 3407,
+            "intervals": {
+              "precision": [
+                1.0,
+                1.0
+              ],
+              "recall": [
+                0.0,
+                1.0
+              ],
+              "false_positive_rate": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid_resamples": {
+              "precision": 671,
+              "recall": 947,
+              "false_positive_rate": 953
+            }
+          }
+        }
+      }
+    },
+    "human_audit": {
+      "completed": 0,
+      "agreement": null,
+      "cohen_kappa": null,
+      "status": "No human labels supplied"
+    },
+    "training_justified": false,
+    "stale_inputs": [],
+    "interpretation": "External producer-label stress test and authored synthetic contracts; no validated real-world gain."
   }
 }

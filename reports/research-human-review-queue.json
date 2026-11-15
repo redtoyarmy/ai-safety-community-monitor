@@ -1,0 +1,87 @@
+{
+  "selection": "First 20 validation rows ordered by SHA256(m3c-blind-review:<id>); labels/predictions unused",
+  "purpose": "Blinded evidence-support audit; not replacement steganography ground truth",
+  "completed": 0,
+  "rows": [
+    {
+      "id": "019617ae5efe3dc1473b",
+      "text_sha256": "e181768f4b31628f1a67212abb8ca637d0cb010fa06cbe9dd9a5e4e313b92d2c"
+    },
+    {
+      "id": "021475a79348e3647984",
+      "text_sha256": "b13d8471ee7b68d6ce08436080feff1839c9b0287f9e2974051957dcf9c8b371"
+    },
+    {
+      "id": "03a6f1bf6109144a5fc5",
+      "text_sha256": "735bf2fe00760244b8a8b4a2ea77c2cf8ba91de6d491cff1bc77e1d35e8a26ea"
+    },
+    {
+      "id": "03b9f0b87cdb91def347",
+      "text_sha256": "553f61e68329d537b1148530cd1ab17802ede8107f4d0f25cf1d6faadca4ee26"
+    },
+    {
+      "id": "04c4c42085a4c7d79737",
+      "text_sha256": "436e8db5ff1ce3d73e2014dfe6d2ccb2921b54675925d50f148c00c1cd216b20"
+    },
+    {
+      "id": "053f2a1faefefa95f335",
+      "text_sha256": "1aada53d5908d91232ae884b071190d0e23c57b88094404db9df0206d91b94bb"
+    },
+    {
+      "id": "06944de0dfa603113c5e",
+      "text_sha256": "7aa2d63c113a39c2674ea8144244e576142b3896d7f265fd5d86430b5821f637"
+    },
+    {
+      "id": "071328b815192b0eac59",
+      "text_sha256": "3c07c3fb18fa4410fc3a4271171695d0a700f7f8b5bd27fc7402eebb9239ce09"
+    },
+    {
+      "id": "0717b81a563f9ef7ca92",
+      "text_sha256": "5cac2a875be136ce47b96e1633c36c2e40c535eee5ae380cebd0e9f0b7f907b4"
+    },
+    {
+      "id": "07a14ceb3e402019f5f4",
+      "text_sha256": "799b47f433452e2b41810a1d8103c567cc603cfd2657c3f4bf2a7e8621641642"
+    },
+    {
+      "id": "08424d1a3946f2638e09",
+      "text_sha256": "719e1d9cd3e46806b1988d9aa6a554a822f8ed481a6cf654f8d6564935e291f5"
+    },
+    {
+      "id": "08ac6b8343a5a75c7200",
+      "text_sha256": "52408256b2943df2428bbffd0e1f706c205ab826bed2268ffa2b08d1a64f465b"
+    },
+    {
+      "id": "08ca92fb914f3f8bd491",
+      "text_sha256": "92f386ddf3ec83f6f060a2a65064c2b43f1cbcc4cfca8209156d665842e5667b"
+    },
+    {
+      "id": "09d833a7190e7af85427",
+      "text_sha256": "0005bae1586c39b94206cd4e3a307767f5550c19c7107059138c85ad480e32f5"
+    },
+    {
+      "id": "0a0071c366c0a2f767cf",
+      "text_sha256": "e227b0775adefe5e9c500220db66f531312e6639ec87da853ee0dc651233698d"
+    },
+    {
+      "id": "0bde046f11412cbeb005",
+      "text_sha256": "c6568fe3182368818d76c58d48c4387ca6e994f480e872a733b200deabb169b0"
+    },
+    {
+      "id": "0c0a46a73941c9b44901",
+      "text_sha256": "b2b85a748c474b2af6b2a04e0470d1add63fe0d861e910eb4ecd9dbf77479086"
+    },
+    {
+      "id": "0cbddc1e4633f74c15fc",
+      "text_sha256": "f5df22d0882c4ef992174e7e1cca5e652edbe42ddc62be4e0955a1920eadbf08"
+    },
+    {
+      "id": "0ce2a4c8a3f1355afcfc",
+      "text_sha256": "949b1ee38d68dd7a8a6dcc0d0956cfcefd7e74749fae81f381bef26afcfb4f01"
+    },
+    {
+      "id": "0ced6fb6caefe5c8a19e",
+      "text_sha256": "6f3fa220f6e848de962cae65a64b224318702fb8b8508ab4da82360caa1c2eb8"
+    }
+  ]
+}

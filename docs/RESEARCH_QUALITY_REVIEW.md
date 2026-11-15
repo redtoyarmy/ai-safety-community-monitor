@@ -96,3 +96,14 @@ are not 40 independent trials. No weights, scripts or external encoder ran.
 
 Current coverage is finite snapshots from approved sources. Neither a zero-alert
 result nor successful endpoint responses mean the web was comprehensively watched.
+
+## Milestone 3C follow-through
+
+The [research protocol](RESEARCH_DETECTION.md) and
+[new evaluation report](../reports/research-detection-evaluation.md) extend this audit
+with a pinned 1,600-example external stress test, domain-separated partitions,
+confidence intervals, explicit abstentions and a human-review workflow. New behavioral
+triage requires separately audited action observations and matched interventions.
+Its synthetic regressions are not evidence of real-world detection accuracy. The
+original 40-example results and historical incident limitations remain intact.
+No human audit, model training or natural-agent behavioral validation is claimed.

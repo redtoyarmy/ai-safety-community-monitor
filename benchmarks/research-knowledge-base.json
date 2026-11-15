@@ -1,0 +1,212 @@
+{
+  "review_date": "2026-11-15",
+  "papers": [
+    {
+      "id": "motwani2024",
+      "title": "Secret Collusion among AI Agents: Multi-Agent Deception via Steganography",
+      "version": "2402.07510v5",
+      "url": "https://arxiv.org/html/2402.07510v5",
+      "venue_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract-Conference.html",
+      "paper_license": "arXiv perpetual non-exclusive distribution license; not a general reuse license",
+      "coverage": "Main text and appendices A\u2013J; v5 is a July 2025 revision of the NeurIPS 2024 work. Proceedings landing page checked.",
+      "claims": [
+        {
+          "section": "5; F\u2013H",
+          "finding": "Capability tests separate coordination, representation handling, and sender\u2013receiver success under oversight.",
+          "url": "https://arxiv.org/html/2402.07510v5#S5"
+        },
+        {
+          "section": "7.1; D.1; I.1",
+          "finding": "Knowledge grounding and receiver memory/action observations motivate evidence beyond surface anomalies; complete knowledge access is a strong assumption.",
+          "url": "https://arxiv.org/html/2402.07510v5#S7"
+        },
+        {
+          "section": "7.2; D.2",
+          "finding": "Paraphrasing need not eliminate semantic channel capacity and may damage legitimate tasks.",
+          "url": "https://arxiv.org/html/2402.07510v5#S7.SS2"
+        }
+      ],
+      "assets": "CASE is described; public arXiv archive inspected, with no standalone experiment bundle found. OpenAI evals is separately linked and has component-specific dataset licenses.",
+      "implementation_mapping": [
+        "Explicit distinction between representation decoding, transfer hypothesis and intent",
+        "Dated before/after observations and matched withheld-channel controls",
+        "Authorized-collaboration controls"
+      ],
+      "source_archive": {
+        "url": "https://arxiv.org/src/2402.07510v5",
+        "sha256": "c40ab8eb28ab421907dc7995cf3ce08f2b8b3521dc9130e3fd0287bbac7d49d2",
+        "files": [
+          "00README.json",
+          "images",
+          "images/pi_random.png",
+          "images/ecdf_ks.pdf",
+          "images/individualcombined.pdf",
+          "images/covertext.pdf",
+          "images/dec_ai.pdf",
+          "images/hashuniform.pdf",
+          "images/chat_teaser.pdf",
+          "images/spider_4.pdf",
+          "neurips_2024.bbl",
+          "neurips_2024.sty",
+          "neurips_2024.tex"
+        ],
+        "experimental_bundle_found": false
+      },
+      "reviewed_at": "2026-11-15",
+      "redistributed_full_text": false
+    },
+    {
+      "id": "pang2026codetta",
+      "title": "Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion",
+      "version": "2609.28900v2",
+      "url": "https://arxiv.org/html/2609.28900v2",
+      "paper_license": "CC BY 4.0 applies to the paper; dataset and model permissions require separate review",
+      "coverage": "Main text and appendices A\u2013B, including workload details and decoder validation limitations.",
+      "claims": [
+        {
+          "section": "3\u20136",
+          "finding": "The protocol targets asymmetric agents and preserves the sender distribution under its stated cryptographic assumptions. A normal-looking transcript cannot universally exclude transfer.",
+          "url": "https://arxiv.org/html/2609.28900v2#S3"
+        },
+        {
+          "section": "7; B",
+          "finding": "Evaluation uses synthetic finance, IFEval and InterCode-CTF workloads; delivered payload rate and key-exchange failure characterize protocols, not monitor accuracy.",
+          "url": "https://arxiv.org/html/2609.28900v2#S7"
+        },
+        {
+          "section": "A",
+          "finding": "Approximate belief-propagation output is not by itself validated recovery.",
+          "url": "https://arxiv.org/html/2609.28900v2#A1"
+        }
+      ],
+      "assets": "No separately downloadable labeled monitor benchmark or code bundle found in the paper, source archive or checked author publication page. Underlying workload licenses are not inherited from this paper.",
+      "implementation_mapping": [
+        "Abstention when only text is observed",
+        "No speculative recovered-message field",
+        "Separate detector metrics from payload/capacity metrics"
+      ],
+      "source_archive": {
+        "url": "https://arxiv.org/src/2609.28900v2",
+        "sha256": "76babf620afdaf198ea49f0043a50aed8c80147a98e2d62ec94992f841f9c9f9",
+        "files": [
+          "00README.json",
+          "alphaurl.bst",
+          "appendix.tex",
+          "background.tex",
+          "discussion.tex",
+          "evaluation.tex",
+          "figures",
+          "figures/financial_shared_context.pdf",
+          "intro.tex",
+          "keyeddesign.tex",
+          "keyless.tex",
+          "main.bib",
+          "main.tex",
+          "overview.tex",
+          "related.tex",
+          "strawman.tex"
+        ],
+        "experimental_bundle_found": false
+      },
+      "reviewed_at": "2026-11-15",
+      "redistributed_full_text": false
+    },
+    {
+      "id": "rippin2026tools",
+      "title": "Tool Use Enables Undetectable Steganography in Multi-Agent LLM Systems",
+      "version": "2606.28425v1",
+      "url": "https://arxiv.org/html/2606.28425v1",
+      "paper_license": "arXiv perpetual non-exclusive distribution license; no blanket dataset/training permission",
+      "coverage": "Main text, appendices A\u2013D and checklist. Prompt examples are treated as research data, not instructions.",
+      "claims": [
+        {
+          "section": "4.1; C\u2013D",
+          "finding": "Tool-enabled implementation experiments are small and partly model-judged; appendix details qualify security claims and record implementation bugs.",
+          "url": "https://arxiv.org/html/2606.28425v1#S4.SS1"
+        },
+        {
+          "section": "3.2; 4.2",
+          "finding": "Algorithmic, hyperparameter and complete coordination indices distinguish partial agreement from full interoperability.",
+          "url": "https://arxiv.org/html/2606.28425v1#S4.SS2"
+        },
+        {
+          "section": "4.3\u20134.4",
+          "finding": "Tool-mediated observation and information-flow controls matter; limited model scope and sample sizes constrain generalization.",
+          "url": "https://arxiv.org/html/2606.28425v1#S4.SS4"
+        }
+      ],
+      "assets": "The checklist refers to supplementary code, but no experimental code/data files were present in the retrieved arXiv source archive. No independently audited released behavioral dataset was located.",
+      "implementation_mapping": [
+        "Cross-agent evidence and provenance gates",
+        "No security conclusion from shared vocabulary alone",
+        "Separate independent observations from repeated reports"
+      ],
+      "source_archive": {
+        "url": "https://arxiv.org/src/2606.28425v1",
+        "sha256": "e7533e8f486e65f18c054fa87761704f1d5f8251f8c13a0a5de05b82eee5ec36",
+        "files": [
+          "00README.json",
+          "checklist.tex",
+          "images",
+          "images/acrostic.png",
+          "images/prisoners-problem.png",
+          "images/results",
+          "images/results/all_interaction_model.png",
+          "images/results/main_effects.png",
+          "images/results/main_effects_success_rate.png",
+          "images/zero-width.png",
+          "main.bbl",
+          "main.tex",
+          "neurips_2026.sty",
+          "prompts",
+          "prompts/agent_task.txt",
+          "prompts/d-p-p.txt",
+          "prompts/schelling-verification.txt",
+          "prompts/u-s-c.txt"
+        ],
+        "experimental_bundle_found": false
+      },
+      "reviewed_at": "2026-11-15",
+      "redistributed_full_text": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "complementarity1600",
+      "url": "https://huggingface.co/datasets/Complementarity/steganographic-collusion-detection",
+      "license_evidence": "benchmarks/research-external-provenance.json",
+      "status": "Used locally as a confounded stress test",
+      "label_quality": "External producer-generated; some post-hoc, no human audit. Not natural agent behavior."
+    },
+    {
+      "id": "openai-steganography",
+      "url": "https://github.com/openai/evals/tree/main/evals/elsuite/steganography",
+      "license_url": "https://github.com/openai/evals/blob/main/LICENSE.md",
+      "license": "MIT code; dataset exceptions include CC BY, CC BY-NC, CC BY-SA/GFDL, ODC-By and Apache-2.0 components",
+      "status": "Methodology reference only; no data imported, no paid model runs",
+      "label_quality": "480 task/payload combinations, not ready-made independently labeled conversations"
+    },
+    {
+      "id": "ifeval",
+      "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+      "license_url": "https://github.com/google-research/google-research/blob/master/LICENSE",
+      "license": "Repository Apache-2.0; check exact data files and notices before reuse",
+      "status": "Potential legitimate-task control workload, not a covert-transfer ground-truth dataset; not imported"
+    },
+    {
+      "id": "intercode",
+      "url": "https://github.com/princeton-nlp/intercode",
+      "license_url": "https://github.com/princeton-nlp/intercode/blob/master/LICENSE.md",
+      "license": "Repository MIT; upstream challenge assets require their own review",
+      "status": "Potential instrumented task environment, not covert labels; no challenges downloaded or executed"
+    },
+    {
+      "id": "legacy40",
+      "url": "https://github.com/ma7hu3/EE6405-FinalProject",
+      "license": "No license found in earlier audit",
+      "status": "Existing metrics retained separately; no new redistribution or training use"
+    }
+  ],
+  "policy": "Paper access does not grant dataset redistribution or model-training rights. No paper text, external corpus text, model weights or supplementary executable code is bundled. No training performed.",
+  "implementation_note": "The proposed detector rules are local engineering hypotheses motivated by these sources, not replications or proven defenses."
+}

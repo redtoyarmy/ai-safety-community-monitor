@@ -4,6 +4,7 @@ from collections import Counter
 import json
 from pathlib import Path
 import sqlite3
+import hashlib
 from .coordination import utcnow,score
 from .provenance import chronology,origin_groups
 from .reporting import escape,link
@@ -21,7 +22,22 @@ def reconcile(candidate_document):
     return candidate_document
 
 
-def audit(db_path,candidates_path,report_path,evaluation_path,tests_path):
+def detection_summary(path):
+    """Optional M3C results; never convert evaluation cases into live incidents."""
+    if not path or not Path(path).exists():
+        return None
+    result=json.loads(Path(path).read_text())
+    stale=[name for name,digest in result['hashes'].items()
+           if not Path(name).exists() or hashlib.sha256(Path(name).read_bytes()).hexdigest()!=digest]
+    return dict(evaluated_at=result['evaluated_at'],external_records=result['external']['records'],
+                external_test=result['external']['splits']['test'],
+                synthetic_test=result['episodes']['splits']['test'],
+                human_audit=result['human_audit'],training_justified=result['training_justified'],
+                stale_inputs=stale,
+                interpretation='External producer-label stress test and authored synthetic contracts; no validated real-world gain.')
+
+
+def audit(db_path,candidates_path,report_path,evaluation_path,tests_path,detection_path='reports/research-detection-evaluation.json'):
     conn=sqlite3.connect('file:'+str(Path(db_path).resolve())+'?mode=ro',uri=True)
     conn.row_factory=sqlite3.Row
     now=utcnow();candidates=reconcile(json.loads(Path(candidates_path).read_text()))
@@ -66,6 +82,8 @@ def audit(db_path,candidates_path,report_path,evaluation_path,tests_path):
               stored_candidate_history=inventory_count,suspected_current_coordination=len(active_suspected),
               coverage=sources,collection_counts=counts,strict_benchmark=strict_metrics,
               external_evaluation={k:v for k,v in external.items() if k not in ('rows','detector_hashes')},tests=tests)
+    detection=detection_summary(detection_path)
+    if detection:data['research_detection']=detection
     lines=['# Intelligence dashboard','',f'Audited: {now}',f'Last research collection: {run["started_at"]}; channel scan: {candidates["scanned_at"]}. No fresh collection performed for this dashboard.','',
            '**Assessment: useful research triage prototype; not a validated early-warning system.**','',
            '| Evidence bucket | Count | Meaning |','| --- | ---: | --- |',
@@ -99,6 +117,17 @@ def audit(db_path,candidates_path,report_path,evaluation_path,tests_path):
             '2. Review primary evidence and dependency chains before upgrading any candidate; retain unknown dates and possible post-publicity imitation.',
             '3. Obtain independently human-labeled agent conversation data and contemporaneous positive archives before claiming validated early warning. Do not tune on the external test set.',
             '4. Evaluate source-level and event-level recall on a prospective, preregistered holdout; preserve failures and false positives.', '']
+    if detection:
+        lines += ['', '## Milestone 3C: research-grounded detection', '',
+                  'Read the [measured evaluation](research-detection-evaluation.md) and [research knowledge base](../docs/RESEARCH_DETECTION.md).', '',
+                  f"Expanded external corpus: **{detection['external_records']}** examples; domain-held-apart test partition: **{detection['external_test']['n']}**. "
+                  'Producer-generated labels and documented confounds limit interpretation. No real-world improvement is established.', '',
+                  'Behavioral analysis now accepts dated action observations and audited matched channel-withheld trials. '
+                  'The external transcript corpus has no such trials, so behavioral coverage there is zero. '
+                  'Public research records have not been relabeled as behavioral evidence.', '',
+                  f"Completed double-human audits: **{detection['human_audit']['completed']}**. Model training justified: **no**. "
+                  'No model training was performed. Synthetic behavior tests establish evidence handling only.', '',
+                  '**Stale evaluation inputs: '+escape(', '.join(detection['stale_inputs']))+'; rerun evaluation.**' if detection['stale_inputs'] else 'Evaluation source/fixture hashes match the current files.', '']
     output=Path(report_path);output.write_text('\n'.join(lines));output.with_suffix('.json').write_text(json.dumps(data,indent=2)+'\n')
     return data
 

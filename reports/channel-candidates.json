@@ -333,7 +333,7 @@
     }
   ],
   "audit": {
-    "audited_at": "2026-11-15T23:16:25.238262+00:00",
+    "audited_at": "2026-11-15T23:49:41.788489+00:00",
     "collection_timestamp_unchanged": true,
     "explanation": "Original new labels compared to the preceding empty scan. Inventory first_seen shows openagentchat.net was already known; five domains are first discoveries, one is rediscovered. All six currently cite one shared investigation inventory."
   }
