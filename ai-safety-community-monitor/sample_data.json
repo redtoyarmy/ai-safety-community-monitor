@@ -1,0 +1,5 @@
+[
+  {"id":"example-001", "subreddit":"MachineLearning", "title":"Synthetic example: sandbox isolation evaluation for AI coding agents", "url":"https://example.invalid/synthetic/example-001", "created_utc":"2026-11-01T12:00:00Z", "body":"Fictional sample about sandbox testing, authorization boundaries and reported evaluation conditions."},
+  {"id":"example-002", "subreddit":"netsec", "title":"Synthetic example: analysis of an AI agent prompt injection test", "url":"https://example.invalid/synthetic/example-002", "created_utc":"2026-11-02T10:00:00Z", "body":"Fictional sample discussing prompt injection defenses and audit logs."},
+  {"id":"example-003", "subreddit":"LocalLLaMA", "title":"Synthetic example: GPU performance improvements", "url":"https://example.invalid/synthetic/example-003", "created_utc":"2026-11-03T09:00:00Z", "body":"Fictional hardware performance discussion."}
+]
