@@ -1,0 +1,11 @@
+{
+  "https://github.com/example/synthetic-containment/issues/1": {
+    "reviewer": "synthetic fixture reviewer",
+    "rationale": "Invented example only: reproduction steps reviewed; the linked correction disputes the result.",
+    "category": "reproducible experiment",
+    "severity": "medium",
+    "reproduction_url": "https://github.com/example/synthetic-containment",
+    "corroborating": ["https://alignmentforum.org/posts/synthetic-control"],
+    "contradictions": ["https://lesswrong.com/posts/synthetic-correction"]
+  }
+}

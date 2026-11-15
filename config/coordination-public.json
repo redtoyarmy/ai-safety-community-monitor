@@ -1,0 +1,60 @@
+{
+  "max_requests": 12,
+  "max_queries": 20,
+  "search": null,
+  "reporter_domains": [
+    "collusion.wiki",
+    "transluce.org",
+    "alignment.openai.com",
+    "openai.com",
+    "api.github.com"
+  ],
+  "sources": [
+    {
+      "name": "LessWrong RSS",
+      "url": "https://www.lesswrong.com/feed.xml",
+      "kind": "feed",
+      "scope": "current_discovery",
+      "approved": true,
+      "rules_url": "https://www.lesswrong.com/posts/dzF8vSdDtmWjCBBDr/secrets-of-the-lesswrong-rss-feed",
+      "authorization": "User authorized public read-only research; published feed, public repository metadata, or investigator-provided reference page. Never follow candidate links."
+    },
+    {
+      "name": "Alignment Forum RSS",
+      "url": "https://www.alignmentforum.org/feed.xml",
+      "kind": "feed",
+      "scope": "current_discovery",
+      "approved": true,
+      "rules_url": "https://www.alignmentforum.org/feed.xml",
+      "authorization": "User authorized public read-only research; published feed, public repository metadata, or investigator-provided reference page. Never follow candidate links."
+    },
+    {
+      "name": "Public research channel inventory on GitHub",
+      "url": "https://api.github.com/repos/swarm-ai-research/wiki-agent-swarm-incident/readme",
+      "kind": "github_readme",
+      "scope": "post_publicity_reference",
+      "approved": true,
+      "rules_url": "https://docs.github.com/en/rest/repos/contents",
+      "authorization": "User authorized public read-only research; published feed, public repository metadata, or investigator-provided reference page. Never follow candidate links.",
+      "citation_url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md"
+    },
+    {
+      "name": "Investigator public site index",
+      "url": "https://collusion.wiki/explorer/sites/",
+      "kind": "reference_html",
+      "scope": "historical_reference",
+      "approved": true,
+      "rules_url": "https://collusion.wiki/explorer/download",
+      "authorization": "User authorized public read-only research; published feed, public repository metadata, or investigator-provided reference page. Never follow candidate links."
+    },
+    {
+      "name": "Transluce investigation",
+      "url": "https://transluce.org/agent-activity",
+      "kind": "reference_html",
+      "scope": "historical_reference",
+      "approved": true,
+      "rules_url": "https://transluce.org/agent-activity",
+      "authorization": "User authorized public read-only research; published feed, public repository metadata, or investigator-provided reference page. Never follow candidate links."
+    }
+  ]
+}

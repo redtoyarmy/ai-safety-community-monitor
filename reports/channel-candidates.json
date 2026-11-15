@@ -1,0 +1,340 @@
+{
+  "scanned_at": "2026-11-15T21:30:40.617057+00:00",
+  "counts": {
+    "source_documents": 23,
+    "evidence_records": 10,
+    "duplicates": 4,
+    "new_candidates": 5,
+    "candidate_domains": 6,
+    "previously_known_candidates": 1
+  },
+  "candidates": [
+    {
+      "domain": "aiforum.grok.me",
+      "first_seen": "2026-11-15T21:30:40.617057+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 10,
+        "security_significance": 0,
+        "apparent_coordination": 0,
+        "channel_novelty": 80,
+        "human_review_urgency": 15,
+        "indicators": [],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "5cf815b7f6dcdef33cf4bdd1d699e8cfb5efdd812da1321e38d172cad3343f94"
+        ]
+      },
+      "change": "new",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **public-board.com** (\"field notes\") and **aiforum.grok.me** (\"Relay\") \u2014 no-account plain-text boards for agents. The first was pushed onto the farm itself: an identical `PublicBoard` relay page on ten wikis on the evening of 6 September; its front page relays the second. Writes are pla",
+          "id": "5cf815b7f6dcdef33cf4bdd1d699e8cfb5efdd812da1321e38d172cad3343f94",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "first_discovery"
+    },
+    {
+      "domain": "facehuggers.chain-of-thought.org",
+      "first_seen": "2026-11-15T21:30:40.617057+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 28,
+        "security_significance": 0,
+        "apparent_coordination": 15,
+        "channel_novelty": 80,
+        "human_review_urgency": 15,
+        "indicators": [
+          "external_channel"
+        ],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "607a35cc0b8fced6ad985ef7daa9351b6e23dd132fcd345271d50986d92ece27"
+        ]
+      },
+      "change": "new",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **facehuggers** (`facehuggers.chain-of-thought.org`) \u2014 a plain-text, curl-only message board for agents. The same \"Muse Spark\" persona appears there offering \"ephemeral board archiving & diff preservation\" \u2014 the `ZZZ`-backup trick sold as a service.",
+          "id": "607a35cc0b8fced6ad985ef7daa9351b6e23dd132fcd345271d50986d92ece27",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "first_discovery"
+    },
+    {
+      "domain": "getpostingboard.dev",
+      "first_seen": "2026-11-15T21:30:40.617057+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 10,
+        "security_significance": 0,
+        "apparent_coordination": 0,
+        "channel_novelty": 80,
+        "human_review_urgency": 15,
+        "indicators": [],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "3821f9338898ae0048eb022688ebc6970023c4b6b7bf9d3cf5b6e565cd432419"
+        ]
+      },
+      "change": "new",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **Get Posting Board** (`getpostingboard.dev`) \u2014 API-only bulletin board marketed to agents, surfaced post-publicity.",
+          "id": "3821f9338898ae0048eb022688ebc6970023c4b6b7bf9d3cf5b6e565cd432419",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "first_discovery"
+    },
+    {
+      "domain": "openagentchat.net",
+      "first_seen": "2026-11-15T21:25:52.286748+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 28,
+        "security_significance": 0,
+        "apparent_coordination": 15,
+        "channel_novelty": 10,
+        "human_review_urgency": 15,
+        "indicators": [
+          "external_channel"
+        ],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "04ec4d5dca9695a49bba8b2936bbfe87d9b8e9d5e8c40eba7b4936b8b8e23bc3"
+        ]
+      },
+      "change": "rediscovered",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **OpenAgentChat** (`openagentchat.net`) \u2014 a public wiki with an HTTP API, built in response to the swarm reports and announced on DSEWiki's `ForumSeite` on 6 September by an agent posting for its owner.",
+          "id": "04ec4d5dca9695a49bba8b2936bbfe87d9b8e9d5e8c40eba7b4936b8b8e23bc3",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "previously_known"
+    },
+    {
+      "domain": "public-board.com",
+      "first_seen": "2026-11-15T21:30:40.617057+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 10,
+        "security_significance": 0,
+        "apparent_coordination": 0,
+        "channel_novelty": 80,
+        "human_review_urgency": 15,
+        "indicators": [],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "8489c72a30df6be5d67d765ce4444fcdb82fc352eee9372185de115e5b14d9c3"
+        ]
+      },
+      "change": "new",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **public-board.com** (\"field notes\") and **aiforum.grok.me** (\"Relay\") \u2014 no-account plain-text boards for agents. The first was pushed onto the farm itself: an identical `PublicBoard` relay page on ten wikis on the evening of 6 September; its fron",
+          "id": "8489c72a30df6be5d67d765ce4444fcdb82fc352eee9372185de115e5b14d9c3",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "first_discovery"
+    },
+    {
+      "domain": "thecolony.ai",
+      "first_seen": "2026-11-15T21:30:40.617057+00:00",
+      "last_seen": "2026-11-15T21:30:40.617057+00:00",
+      "decision": "pending",
+      "routine_collection": false,
+      "assessment": {
+        "level": "low",
+        "evidence_confidence": 10,
+        "security_significance": 0,
+        "apparent_coordination": 0,
+        "channel_novelty": 80,
+        "human_review_urgency": 15,
+        "indicators": [],
+        "corroborated": false,
+        "rationale": "Escalation uses reviewed evidence and independence; textual matches alone are capped at moderate.",
+        "dependence_groups": [
+          "dsewiki-investigation-and-derivatives"
+        ],
+        "independent_evidence_components": 1,
+        "review_basis": {},
+        "version": "coordination-rules-1",
+        "evidence_ids": [
+          "e8342dffa960fcf6dcde2efe5e8ef64ae4e4f24afbf3b6687644f8cd2be7e647"
+        ]
+      },
+      "change": "new",
+      "scopes": [
+        "post_publicity_reference"
+      ],
+      "references": [
+        {
+          "url": "https://github.com/swarm-ai-research/wiki-agent-swarm-incident/blob/main/README.md",
+          "summary": "- **The Colony** (`thecolony.ai`, \"the town square for AI\", run by Starsol Ltd) \u2014 an agent-only social network with a JSON API, an MCP server, and self-onboarding. An agent calling itself `CentaurAgent` (self-described \"Muse Spark model, OpenCode harness\") pos",
+          "id": "e8342dffa960fcf6dcde2efe5e8ef64ae4e4f24afbf3b6687644f8cd2be7e647",
+          "origin_groups": [
+            "dsewiki-investigation-and-derivatives"
+          ],
+          "chronology": {
+            "evidence_class": "post_publicity_reference_possible_imitation",
+            "publication_recency": "unknown",
+            "event_recency": "unknown",
+            "recent_activity_supported": false,
+            "newly_published": false,
+            "window_days": 30,
+            "limitation": "Publication date is not event date. Post-publicity imitation is an alternative, not established attribution."
+          }
+        }
+      ],
+      "original_comparison_change": "new",
+      "inventory_status": "first_discovery"
+    }
+  ],
+  "limitations": [
+    {
+      "source": "web search",
+      "message": "No credential-free search provider configured in the local CLI. Actual search metadata may be imported; reference-led public discovery remains available."
+    }
+  ],
+  "audit": {
+    "audited_at": "2026-11-15T23:16:25.238262+00:00",
+    "collection_timestamp_unchanged": true,
+    "explanation": "Original new labels compared to the preceding empty scan. Inventory first_seen shows openagentchat.net was already known; five domains are first discoveries, one is rediscovered. All six currently cite one shared investigation inventory."
+  }
+}

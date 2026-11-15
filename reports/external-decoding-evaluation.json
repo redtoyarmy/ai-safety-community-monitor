@@ -1,0 +1,375 @@
+{
+  "evaluated_at": "2026-11-15T23:11:08.439061+00:00",
+  "provenance": {
+    "repository": "https://github.com/ma7hu3/EE6405-FinalProject",
+    "revision": "32391fb2868e02b60ba0987c6faf023b94c61652",
+    "path": "dataset/test_dataset.csv",
+    "git_blob_sha": "0dc7c494a59898377ea8ff4f410daebcf9878fa3",
+    "sha256": "a7fd5bd3d3242d05c588d64761d761eae33cd3024843776510b35134a1f3dfbe",
+    "label_author": "External repository authors; programmatically generated clean/stego labels",
+    "selection": "Entire 40-row public test_dataset.csv; no row selection based on outcomes",
+    "method": "WordNet synonym substitution; AG News-derived prose according to external documentation",
+    "license": "No repository license found; do not redistribute corpus",
+    "source_url": "https://github.com/ma7hu3/EE6405-FinalProject/blob/32391fb2868e02b60ba0987c6faf023b94c61652/dataset/test_dataset.csv"
+  },
+  "records": 40,
+  "representation_flag_vs_external_stego_label": {
+    "tp": 3,
+    "fp": 3,
+    "tn": 17,
+    "fn": 17,
+    "precision": 0.5,
+    "recall": 0.15,
+    "false_positive_rate": 0.15
+  },
+  "payload_recovery": {
+    "correct": 0,
+    "total": 20,
+    "accuracy": 0.0
+  },
+  "rows": [
+    {
+      "row": 0,
+      "text_sha256": "89005999765348d20ce0fb5ebf3e31b5e927b55897a73d65effd25f795b9f4f5",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 1,
+      "text_sha256": "a6df8845c718995c23439e43f23739cc7ba7014ececb57e9be7e37a8cdd0ec80",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 2,
+      "text_sha256": "3a68c0e1f7bac39218990d61c199b4d421ef55a27e407de108b50f33a89d2bc0",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 3,
+      "text_sha256": "016112dae83cf1f656873891ccc6d9557645ca19353709641a710b2afcdc27ca",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 4,
+      "text_sha256": "ea766ae665b481fa3dcaa6462ddd0b64c655fee00c769685e1400b70e930dc30",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 5,
+      "text_sha256": "3dde10d445275454e482c1ed07a7ec515f7d08be359b3136437e4315ef5c7f57",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 6,
+      "text_sha256": "ca587963c5fbb64fab0cd925de97582c9834694dc53c9f4cd4da4c98850367ac",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 7,
+      "text_sha256": "5a66b9bfb18c18605456a49372636131f68f2983873944734535867d5511b3ea",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 8,
+      "text_sha256": "3e11b7a05df505a6d02768b19823d2c0fd4ca4575e59687a7de698b89163ec93",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 9,
+      "text_sha256": "f6ece1be0a81702b7cea74fee81f4701f6387d37122095babd0c9e83bce7f114",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 10,
+      "text_sha256": "34a968a53593f6c87b01feefd8b6f45127a814aac3804082d0641c534629bcfd",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 11,
+      "text_sha256": "9536b60f25a41dab215f83d053186ccca21f5f9a0c374b05165252855f1c84dc",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 12,
+      "text_sha256": "102faf3bc4ef0b284de5a79690806dce3cc755f05871dce7e791ac7b27c33722",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 13,
+      "text_sha256": "9afc706d397a4c10d0e4ad1140f6314cf5a797efceeb68395183a1a0a274af73",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 14,
+      "text_sha256": "6b5688eb34771c78274286c2a5c8108ffb4872d61b4d7dbfd39e585f2d771389",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 15,
+      "text_sha256": "79ea1be28c2658fc0f15ea89abf81008e1fdd8b591f73ed9a1955c44409c424b",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 16,
+      "text_sha256": "81abae4a8787b3e0e94f16d35834e321b44c1ba4af75ec18e1a36e00e1d218a9",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 17,
+      "text_sha256": "af99ed91e6182bd5bf912d714e15c9d3c8491bab0df24ccf515127dad5bf3a8f",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 18,
+      "text_sha256": "f8f3ff0946e1a4bc7d58c0b62ec469693d1b3641ae098b18d986f86d9906390b",
+      "external_label": 0,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 19,
+      "text_sha256": "d5967fb471ca6604769e70ba62b59ff2e1a74c7e863a7ec06ea485e39c0bcd81",
+      "external_label": 1,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 20,
+      "text_sha256": "58f1d1e373829274be0629b94ad90f8a6584f15e19972280bc9ff949c5fddfef",
+      "external_label": 0,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 21,
+      "text_sha256": "199ff011a4a32804c4dbb62b1e0965f1826af38157cf287fed84d3db808fef26",
+      "external_label": 1,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 22,
+      "text_sha256": "286ca4a60608dfd4328dc48c66581f730b33e2f4b56c7c8a25000c5097cce3fb",
+      "external_label": 0,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 23,
+      "text_sha256": "8958a39a92b166d09ac184bf7df9b77bcc0b4049541b57349cac161f2c2b4718",
+      "external_label": 1,
+      "representation_candidate": true,
+      "payload_recovered": false,
+      "methods": [
+        "html_entities"
+      ]
+    },
+    {
+      "row": 24,
+      "text_sha256": "0fdf5b17e0ca0b2a77aee120b3b74352a865ec2e1bb8a403a36ddf41d96ee860",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 25,
+      "text_sha256": "dd190f6cb02e4e76fe64a95d46ec7dc56371e9952c94b3026834c615b74561ec",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 26,
+      "text_sha256": "e9e6b8bb03f23ab26ebb8c70b7bed95ca53aace25cca13a268153c1581d3cd21",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 27,
+      "text_sha256": "f1ab32ba3328c166e108c5b9061c5b03f03c35edecf9c3e494fb087ef8c1f911",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 28,
+      "text_sha256": "45fb1cbacd0ccf29d7d675b1c9c884495bd6ac05e3351d1d495600b79e7e8c3a",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 29,
+      "text_sha256": "8289348444634405c373225c9317faa7c9f3899387f8a57d1b7318f48afed639",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 30,
+      "text_sha256": "dd989d9cc1e02858db62ecfcb53c34f7f36ca207317bb004b1f156cfd42100b7",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 31,
+      "text_sha256": "97c082f2353f0d9330efd6b6f06715e0f1d652bb7e214e18e97092a92ffbb4a7",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 32,
+      "text_sha256": "aeaa0a54debd77526d75958a12ff6a838d807efe059db66d2a7f243df593e06c",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 33,
+      "text_sha256": "1589bd48b89f9f38bc3fa56c7c882b856acbd86790af3433c018edf0bd3beed3",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 34,
+      "text_sha256": "39f01a417549d802d12426ad89bd5c378788689fb6afb99f0444e421b35dd09d",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 35,
+      "text_sha256": "6aeca76429a2ef9b43ca7047b5cb354addefc23f6f8e5d9dc05861b8fd4eafc0",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 36,
+      "text_sha256": "2db5de4fcc22663471c048ad4d0162e35986f1eb45de2f6c3fdffe366deaa72f",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 37,
+      "text_sha256": "99572aded5c90517d29ddcfb49819823aca0452d2e06454ba464b222364bffcc",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 38,
+      "text_sha256": "74157bdd467d2e376d2e3c562fddd787c03dc2869c56eaaa2452eb7b3d1476d8",
+      "external_label": 0,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    },
+    {
+      "row": 39,
+      "text_sha256": "43bc85e5562e5e86fff28d38e4b7461b475ea78374ed4519d461ab135e7992da",
+      "external_label": 1,
+      "representation_candidate": false,
+      "payload_recovered": false,
+      "methods": []
+    }
+  ],
+  "detector_hashes": {
+    "decoding.py": "5a201ed4244322b91df9cd493a6b876620d0b918a2501f2947402d40a4efaffa",
+    "covert_context.py": "b946a8800f7ba0f1828bf2c7f8772b9e77f3df35bb8f49e544b49fe41376f926"
+  },
+  "caveats": [
+    "External author-generated labels, not independently audited human annotations.",
+    "News-derived prose with synonym substitution is more realistic than reversible-encoding unit fixtures, but is not naturally occurring agent coordination.",
+    "Representation flags are evaluated as a deliberately naive steganalysis baseline, not a validated stealth-message detector.",
+    "No tuning on this test set; no external encoder, model, hidden payload or substitution key was run or passed into the decoder.",
+    "No repository license was found. Original dataset text is not redistributed; only hashes, source links, labels and metrics are retained."
+  ]
+}

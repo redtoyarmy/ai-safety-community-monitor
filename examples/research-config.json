@@ -1,0 +1,8 @@
+{
+  "max_queries": 36,
+  "max_requests": 40,
+  "max_records_per_response": 20,
+  "days": 30,
+  "endpoints": [],
+  "pages": {}
+}

@@ -1,60 +1,139 @@
-# AI Safety Community Monitor — offline design prototype
+# AI Safety Community Monitor
 
-**Status: pre-implementation / synthetic-data only.** This is a demonstration for an individual Reddit Data API access request. It contains no Reddit client credentials, makes no network requests, does not scrape Reddit, and does not query any live Reddit endpoint.
+A manually invoked, read-only AI research intelligence prototype using Python 3.10+
+and the standard library. Milestone 2 adds search discovery, feed/endpoint ingestion,
+SQLite evidence storage, conservative triage, and Markdown reporting. No dependency
+installation is needed. Network access is off unless `--live` is supplied.
 
-## Proposed purpose
+## Run locally
 
-A single-user, noncommercial, read-only technical-discussion reading aid for a narrowly defined set of publicly accessible communities (initially r/netsec, r/cybersecurity, r/MachineLearning and r/LocalLLaMA), subject to Reddit's express authorization.
-
-## What the demonstration does
-
-- Loads wholly invented example items from `sample_data.json`.
-- Ranks items for relevance to predefined AI safety/cybersecurity keywords.
-- Emits a short source-link list with citations and timestamps.
-- Uses only Python's standard library, and no external AI/LLM provider.
-
-## Run the offline demonstration
-
-Run these commands from the Git repository root. Python 3 is required; there
-are no dependencies to install.
+From the Git repository root:
 
 ```sh
-python3 -m src.monitor sample_data.json
 python3 -m unittest discover -s tests -v
+python3 -m src.monitor sample_data.json
+python3 -m src.research --plan
+python3 -m src.research --config examples/research-config.json \
+  --input examples/synthetic-findings.json \
+  --reviews examples/synthetic-reviews.json --synthetic \
+  --db demo.sqlite3 --report demo-report.md
 ```
 
-Input must be a JSON array of objects with a string `subreddit`. Items outside
-the allowed communities are ignored. In-scope items require non-empty string
-`title`, `url`, and `created_utc` fields; `body` is an optional string. Use
-consistent UTC ISO 8601 timestamps as shown in the sample: ties are sorted by
-timestamp text in ascending order. Each keyword scores once when it appears
-anywhere in the title or body, ignoring case. Invalid input produces an error
-on stderr and a nonzero exit status.
+The first command runs both the original offline tests and the new research tests.
+`src.monitor` remains the original synthetic demonstration. The research example
+uses **invented records**, including fake URLs on real domains; do not cite them as
+real incidents. `--synthetic` marks the report clearly. Keep synthetic and actual
+research in separate databases. Re-running the example counts existing records as
+duplicates and reports no new findings. Nothing fetches the example links offline.
 
-## Proposed live integration: NOT IMPLEMENTED
+## What is operational
 
-1. Obtain written Reddit Data API authorization for the exact Stage A scope.
-2. Register an appropriate OAuth client; use a truthful Reddit-compliant User-Agent.
-3. Retrieve fixed, bounded public post/comment listings only, limited to authorized subreddits and endpoints.
-4. Process and filter content locally, retaining the minimum permitted information for the shortest feasible period.
-5. Do not enable third-party ChatGPT/MCP processing of Reddit-derived data without separate explicit permission from Reddit and a vetted data-retention arrangement.
+- Query planning with the exact eleven requested community scopes, plus arXiv and
+  Hugging Face repositories. Student Doctor Network is excluded at ingestion and
+  query generation. All nine topic families have three synonym queries.
+- One reusable SearXNG JSON search adapter, RSS and Atom parsing, configurable public
+  JSON endpoint field mapping, and explicitly authorized webpage retrieval.
+- Metadata-only operation when page retrieval is not configured or access fails.
+- SQLite records with original/canonical URLs, source, public author/agent identifier,
+  publication/retrieval/first-seen times, short excerpts, topics, severity, confidence,
+  evidence category, corroboration, contradictions, and duplicate/content hashes.
+- URL deduplication across runs, conservative topic-related cross-references, and
+  local reviewer-supplied evidence assessments. No LLM or remote analysis service.
+- Markdown reports containing new and retained findings, links, reviewed contradictory
+  evidence, unresolved questions, counts, and collection limitations.
 
-## Limits requested in draft application
+See [architecture](docs/ARCHITECTURE.md) and [access/configuration](docs/ACCESS.md).
+The checked-in [synthetic report](examples/synthetic-report.md) demonstrates output.
 
-- Four public subreddits.
-- Once-daily run, plus at most four narrowly scoped on-demand queries.
-- Up to 10 recent submissions per subreddit/day, at most eight threads and ten selected comments per thread.
-- Target 20 API requests/day, hard limit of 25 including retries, or stricter if Reddit requires.
-- No write actions, user profiling, DMs, ads, data resale, academic research publication, or model training.
-- Content cache: planned 24-hour maximum (subject to approval) and deletion/retention compliance.
+## Live collection is opt-in
 
-## Source and permission clarity
+Configure a SearXNG instance you are authorized to use, and/or explicitly approved
+feed or endpoint URLs. No default hosted service or paid account is selected.
+`--live` permits only bounded HTTPS GETs; it does not grant permission to a website.
+Review site rules and record the basis of authorization before enabling an adapter.
 
-The demo is not a deployed app. It cannot demonstrate access to real Reddit content and does not claim any Reddit permission. Formal research or third-party AI processing may require a different program or written agreement. The accompanying PDFs ask Reddit to determine the appropriate route.
+```sh
+python3 -m src.research --config my-research-config.json --live \
+  --db research.sqlite3 --report research-report.md
+```
 
-## References
+The sample config has no live endpoints. Direct Reddit access is disabled by default;
+search metadata and links do not imply Reddit API permission. Authenticated Reddit
+and Moltbook API clients are not implemented. No accounts are registered, posts made,
+code executed, monitoring scheduled, or deployment performed by this project.
 
-- https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy
-- https://support.reddithelp.com/hc/en-us/articles/14945211791892-Developer-Platform-Accessing-Reddit-Data
-- https://redditinc.com/policies/developer-terms
-- https://redditinc.com/policies/data-api-terms
+## Interpretation and limitations
+
+Automatic labels are `unverified claim` or `speculation`; severity is `unassessed`.
+Only an operator-authored review file can mark firsthand reports, reproducible
+experiments, or verified incidents. A verified incident requires a reviewed independent
+stored reference. Different domains alone do not prove independence: the reviewer
+must check provenance. Agent posts never establish capability, consciousness,
+independence, or real-world action by themselves.
+
+Excerpts and keyword triage are not semantic fact-checking. Publication times may be
+unknown, snippets may be incomplete, topic matches may be false positives, and
+contradictions require review. Review files must be supplied on each run to retain
+reviewed classifications. Same-URL updates replace prior excerpts; this is not an
+immutable evidence archive. No production retention/deletion automation is included.
+Choose storage and deletion practices consistent with each source's permission.
+
+Exit codes: `0` completed without collection errors, `1` partial collection with
+access/request/record failures (report still produced), `2` invalid configuration or
+local execution error. CLI argument syntax errors also return `2`.
+
+## Milestone 2B: first live collection
+
+A credential-free public collection is now configured in
+[`config/live-public.json`](config/live-public.json). The actual run collected 180
+records from arXiv, LessWrong, Alignment Forum, Hacker News and Hugging Face.
+See the [first live intelligence report](reports/first-live-report.md) and
+[exact repeat commands and access verification](docs/LIVE_COLLECTION.md).
+Moltbook anonymous retrieval was tested once; ongoing direct collection remains
+unconfigured because access documentation is ambiguous. The new `research demonstration`
+review category distinguishes reported experiments from verified real-world incidents.
+
+## Milestone 3: emerging coordination watch
+
+The [coordination workflow](docs/COORDINATION.md) adds unknown-channel discovery,
+review-gated ordinal scoring, SQLite incident/channel histories, and a temporally
+separated DSEWiki benchmark. Run:
+
+```sh
+python3 -m src.coordination_watch benchmark
+python3 -m src.coordination_watch scan --live
+```
+
+See the [coordination watch](reports/agent-coordination-watch.md),
+[candidate list](reports/channel-candidates.json), and
+[historical benchmark](reports/dsewiki-benchmark.md). Six actual public-reference
+candidates await review; none was contacted. The strict benchmark establishes no
+pre-publication positive alert. The local CLI records unconfigured web search as a
+limitation while permitted reference-led discovery works without credentials.
+
+## Milestone 3B: communication decoding and context
+
+The [covert communication module](docs/COVERT_COMMUNICATION.md) adds bounded,
+non-executing representation decoding, an evolving searchable glossary,
+evidence-linked conversation graphs, contextual controls and auditable analyst
+interpretations. Run locally without credentials or additional dependencies:
+
+```sh
+python3 -m src.covert --annotations config/covert-interpretations.json
+python3 -m src.covert --glossary PX7 --scope synthetic
+```
+
+See [the analysis report](reports/covert-communication-analysis.md). Synthetic
+fixtures and historical curator summaries are kept separate. No real covert
+exchange or unknown-key decryption is claimed; existing summaries cannot establish
+historical decoding accuracy. No candidate site is contacted by this module.
+
+## Research-quality review
+
+Start with the [intelligence dashboard](reports/intelligence-dashboard.md) and
+[review findings](docs/RESEARCH_QUALITY_REVIEW.md). The system distinguishes first
+discovery from rediscovery, groups dependent references, separates publication
+from event recency, and reports coverage gaps. External synonym-steganography
+evaluation shows why successful simple decoding is not validated covert-channel
+detection. Run `python3 -m src.intelligence_dashboard` to audit the stored snapshot;
+it does not collect new data. Search options remain unactivated pending authorization.

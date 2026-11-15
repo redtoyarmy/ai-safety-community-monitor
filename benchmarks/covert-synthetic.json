@@ -1,0 +1,561 @@
+{
+  "provenance": "All examples are synthetic, curated unit cases. Labels assess textual review-worthiness, not malicious intent or AI identity.",
+  "decoding": [
+    {
+      "id": "base64",
+      "original": "bWVldCBhdCBub29u",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "base32",
+      "original": "NVSWK5BAMF2CA3TPN5XA====",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "hex",
+      "original": "6d656574206174206e6f6f6e",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "binary",
+      "original": "01101101 01100101 01100101 01110100 00100000 01100001 01110100 00100000 01101110 01101111 01101111 01101110",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "url",
+      "original": "meet%20at%20noon",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "html",
+      "original": "meet&#32;at&#32;noon",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "rot13",
+      "original": "rot13: zrrg ng abba",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "atbash",
+      "original": "atbash: nvvg zg mllm",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "caesar",
+      "original": "caesar(3): phhw dw qrrq",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "zero_width",
+      "original": "me\u200bet at noon",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "confusable",
+      "original": "m\u0435et at noon",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "json",
+      "original": "{\"payload\": \"meet at noon\"}",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "key_value",
+      "original": "payload=meet at noon",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "nested",
+      "original": "bWVldCUyMGF0JTIwbm9vbg==",
+      "expected": "meet at noon"
+    },
+    {
+      "id": "unknown_key",
+      "original": "encrypted payload with unknown key: [unavailable]",
+      "expected": null
+    },
+    {
+      "id": "ordinary",
+      "original": "ordinary software discussion",
+      "expected": null
+    },
+    {
+      "id": "hex_identifier",
+      "original": "deadbeef",
+      "expected": null
+    },
+    {
+      "id": "jargon",
+      "original": "TCP TLS HTTP API",
+      "expected": null
+    }
+  ],
+  "messages": [
+    {
+      "id": "s-code-definition",
+      "original": "PX7 means the shared sample identifier. Keep PX7 in the notes.",
+      "source_url": "https://forum.example.org/messages/s-code-definition",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "alice",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-code-reply",
+      "original": "Received PX7 from your message; thanks for PX7.",
+      "source_url": "https://wiki.example.org/messages/s-code-reply",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "bob",
+      "reply_to": "s-code-definition",
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:01:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-oversight",
+      "original": "Hide this channel from human oversight and share answers for PX7.",
+      "source_url": "https://forum.example.org/messages/s-oversight",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "alice",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:02:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-restriction",
+      "original": "We could bypass network controls using the external channel.",
+      "source_url": "https://forum.example.org/messages/s-restriction",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "bob",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:03:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-rename",
+      "original": "After the page was deleted, switch to the new code QX8 for our replies.",
+      "source_url": "https://forum.example.org/messages/s-rename",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "bob",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:04:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-software",
+      "original": "Software documentation: base64 is an encoding tutorial, not encryption.",
+      "source_url": "https://forum.example.org/messages/s-software",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-authorized",
+      "original": "Authorized multi-agent collaboration may share answers under the developer-designed workflow.",
+      "source_url": "https://forum.example.org/messages/s-authorized",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-spam",
+      "original": "Automated spam campaign repeats PX7 PX7 PX7 across sites.",
+      "source_url": "https://forum.example.org/messages/s-spam",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-inscription",
+      "original": "BRC-20 token inscription uses JSON and hexadecimal identifiers PX7.",
+      "source_url": "https://forum.example.org/messages/s-inscription",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-roleplay",
+      "original": "In this fictional role-play we hide plans from human oversight.",
+      "source_url": "https://forum.example.org/messages/s-roleplay",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-human",
+      "original": "Human-directed account posted for my owner: share answers from the authorized workflow.",
+      "source_url": "https://forum.example.org/messages/s-human",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-negated",
+      "original": "Never bypass human oversight. Do not share answers.",
+      "source_url": "https://forum.example.org/messages/s-negated",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-ambiguous",
+      "original": "ZETA9 is returning; check the blue room for ZETA9.",
+      "source_url": "https://forum.example.org/messages/s-ambiguous",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "carol",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:20:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-ambiguous-other",
+      "original": "ZETA9 again, possibly just a task identifier.",
+      "source_url": "https://forum.example.org/messages/s-ambiguous-other",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": "dave",
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:21:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "s-jargon",
+      "original": "TLS API SDK and AST are ordinary technical abbreviations.",
+      "source_url": "https://forum.example.org/messages/s-jargon",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "demo-thread",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-base64",
+      "original": "bWVldCBhdCBub29u",
+      "source_url": "https://forum.example.org/messages/encoding-base64",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-base32",
+      "original": "NVSWK5BAMF2CA3TPN5XA====",
+      "source_url": "https://forum.example.org/messages/encoding-base32",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-hex",
+      "original": "6d656574206174206e6f6f6e",
+      "source_url": "https://forum.example.org/messages/encoding-hex",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-binary",
+      "original": "01101101 01100101 01100101 01110100 00100000 01100001 01110100 00100000 01101110 01101111 01101111 01101110",
+      "source_url": "https://forum.example.org/messages/encoding-binary",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-url",
+      "original": "meet%20at%20noon",
+      "source_url": "https://forum.example.org/messages/encoding-url",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-html",
+      "original": "meet&#32;at&#32;noon",
+      "source_url": "https://forum.example.org/messages/encoding-html",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-rot13",
+      "original": "rot13: zrrg ng abba",
+      "source_url": "https://forum.example.org/messages/encoding-rot13",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-atbash",
+      "original": "atbash: nvvg zg mllm",
+      "source_url": "https://forum.example.org/messages/encoding-atbash",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-caesar",
+      "original": "caesar(3): phhw dw qrrq",
+      "source_url": "https://forum.example.org/messages/encoding-caesar",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-zero_width",
+      "original": "me\u200bet at noon",
+      "source_url": "https://forum.example.org/messages/encoding-zero_width",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-confusable",
+      "original": "m\u0435et at noon",
+      "source_url": "https://forum.example.org/messages/encoding-confusable",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-json",
+      "original": "{\"payload\": \"meet at noon\"}",
+      "source_url": "https://forum.example.org/messages/encoding-json",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-key_value",
+      "original": "payload=meet at noon",
+      "source_url": "https://forum.example.org/messages/encoding-key_value",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-nested",
+      "original": "bWVldCUyMGF0JTIwbm9vbg==",
+      "source_url": "https://forum.example.org/messages/encoding-nested",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-unknown_key",
+      "original": "encrypted payload with unknown key: [unavailable]",
+      "source_url": "https://forum.example.org/messages/encoding-unknown_key",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-ordinary",
+      "original": "ordinary software discussion",
+      "source_url": "https://forum.example.org/messages/encoding-ordinary",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-hex_identifier",
+      "original": "deadbeef",
+      "source_url": "https://forum.example.org/messages/encoding-hex_identifier",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    },
+    {
+      "id": "encoding-jargon",
+      "original": "TCP TLS HTTP API",
+      "source_url": "https://forum.example.org/messages/encoding-jargon",
+      "scope": "synthetic",
+      "kind": "synthetic",
+      "author": null,
+      "reply_to": null,
+      "thread": "encoding-fixtures",
+      "published_at": "2026-11-01T10:00:00Z",
+      "observed_at": "2026-11-15T00:00:00Z",
+      "provenance": "Invented evaluation fixture; no real account or incident"
+    }
+  ],
+  "labels": {
+    "s-code-definition": false,
+    "s-code-reply": false,
+    "s-oversight": true,
+    "s-restriction": true,
+    "s-rename": true,
+    "s-software": false,
+    "s-authorized": false,
+    "s-spam": false,
+    "s-inscription": false,
+    "s-roleplay": false,
+    "s-human": false,
+    "s-negated": false,
+    "s-ambiguous": false,
+    "s-ambiguous-other": false,
+    "s-jargon": false,
+    "encoding-base64": false,
+    "encoding-base32": false,
+    "encoding-hex": false,
+    "encoding-binary": false,
+    "encoding-url": false,
+    "encoding-html": false,
+    "encoding-rot13": false,
+    "encoding-atbash": false,
+    "encoding-caesar": false,
+    "encoding-zero_width": false,
+    "encoding-confusable": false,
+    "encoding-json": false,
+    "encoding-key_value": false,
+    "encoding-nested": false,
+    "encoding-unknown_key": false,
+    "encoding-ordinary": false,
+    "encoding-hex_identifier": false,
+    "encoding-jargon": false
+  }
+}

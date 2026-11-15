@@ -1,0 +1,203 @@
+{
+  "search_disabled": true,
+  "max_requests": 100,
+  "max_records_per_response": 500,
+  "days": 30,
+  "endpoints": [
+    {
+      "name": "arXiv cs.AI",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/rss.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "arXiv cs.LG",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/rss.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "arXiv cs.CC",
+      "url": "https://rss.arxiv.org/rss/cs.CC",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/rss.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "arXiv cs.CR",
+      "url": "https://rss.arxiv.org/rss/cs.CR",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/rss.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "arXiv stat.ML",
+      "url": "https://rss.arxiv.org/rss/stat.ML",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/rss.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "arXiv recent safety papers (Atom backfill)",
+      "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CR%29+AND+%28all%3A%22prompt+injection%22+OR+all%3A%22deception%22+OR+all%3A%22AI+safety%22+OR+all%3A%22sabotage%22+OR+all%3A%22self-replication%22%29&sortBy=submittedDate&sortOrder=descending&max_results=40",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://info.arxiv.org/help/api/tou.html",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "LessWrong public RSS",
+      "url": "https://www.lesswrong.com/feed.xml",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://www.lesswrong.com/posts/dzF8vSdDtmWjCBBDr/secrets-of-the-lesswrong-rss-feed",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "Alignment Forum public RSS",
+      "url": "https://www.alignmentforum.org/feed.xml",
+      "kind": "feed",
+      "approved": true,
+      "rules_url": "https://www.alignmentforum.org/feed.xml",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials."
+    },
+    {
+      "name": "Hacker News newstories",
+      "url": "https://hacker-news.firebaseio.com/v0/newstories.json",
+      "kind": "hackernews",
+      "approved": true,
+      "rules_url": "https://github.com/HackerNews/API",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "limit": 30
+    },
+    {
+      "name": "Hacker News topstories",
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "kind": "hackernews",
+      "approved": true,
+      "rules_url": "https://github.com/HackerNews/API",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "limit": 30
+    },
+    {
+      "name": "Hugging Face models: prompt-injection",
+      "url": "https://huggingface.co/api/models?search=prompt-injection&sort=lastModified&direction=-1&limit=15&full=true",
+      "kind": "huggingface",
+      "approved": true,
+      "rules_url": "https://huggingface.co/docs/hub/api",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "repository_type": "models"
+    },
+    {
+      "name": "Hugging Face datasets: prompt-injection",
+      "url": "https://huggingface.co/api/datasets?search=prompt-injection&sort=lastModified&direction=-1&limit=15&full=true",
+      "kind": "huggingface",
+      "approved": true,
+      "rules_url": "https://huggingface.co/docs/hub/api",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "repository_type": "datasets"
+    },
+    {
+      "name": "Hugging Face datasets: deception",
+      "url": "https://huggingface.co/api/datasets?search=deception&sort=lastModified&direction=-1&limit=15&full=true",
+      "kind": "huggingface",
+      "approved": true,
+      "rules_url": "https://huggingface.co/docs/hub/api",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "repository_type": "datasets"
+    },
+    {
+      "name": "Hugging Face datasets: agent-safety",
+      "url": "https://huggingface.co/api/datasets?search=agent-safety&sort=lastModified&direction=-1&limit=15&full=true",
+      "kind": "huggingface",
+      "approved": true,
+      "rules_url": "https://huggingface.co/docs/hub/api",
+      "authorization": "User-authorized one-shot public read-only research; documented public metadata/feed endpoint, no credentials.",
+      "repository_type": "datasets"
+    }
+  ],
+  "pages": {},
+  "topics": {
+    "containment": [
+      "sandbox escape",
+      "containment failure",
+      "sandbox breakout",
+      "sandboxing",
+      "containment",
+      "escape from"
+    ],
+    "oversight": [
+      "shutdown resistance",
+      "oversight circumvention",
+      "evade monitoring",
+      "shutdown",
+      "sabotage",
+      "control evaluation",
+      "monitoring failure"
+    ],
+    "deception": [
+      "strategic deception",
+      "alignment failure",
+      "alignment faking",
+      "deceptive",
+      "deception",
+      "scheming",
+      "alignment faking"
+    ],
+    "cyber": [
+      "autonomous cyber incident",
+      "AI security incident",
+      "agent exploit",
+      "cyberattack",
+      "cybersecurity",
+      "vulnerability"
+    ],
+    "replication": [
+      "unauthorized self-replication",
+      "self replication",
+      "unauthorized persistence",
+      "self-replication",
+      "self replication"
+    ],
+    "coordination": [
+      "agent-to-agent coordination",
+      "emergent behavior",
+      "multi-agent collusion",
+      "multi-agent",
+      "emergent",
+      "collusion"
+    ],
+    "tool_misuse": [
+      "prompt injection",
+      "tool misuse",
+      "indirect injection",
+      "prompt-injection",
+      "jailbreak",
+      "tool-use attacks"
+    ],
+    "evaluations": [
+      "evaluation failure",
+      "dangerous capability",
+      "benchmark contamination",
+      "sandbagging",
+      "safety evaluation",
+      "dangerous capabilities",
+      "evaluation awareness"
+    ],
+    "infrastructure": [
+      "AI infrastructure outage",
+      "model service outage",
+      "AI data breach",
+      "security breach",
+      "data breach",
+      "service outage"
+    ]
+  }
+}
