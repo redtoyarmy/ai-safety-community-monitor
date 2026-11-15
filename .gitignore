@@ -1,0 +1,33 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+api_key
+api_key.*
+api_keys
+api_keys.*
+credentials.json
+secrets.json
+secrets/
+*.pem
+*.key
+
+# Local databases and SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/

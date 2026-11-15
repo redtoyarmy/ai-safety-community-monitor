@@ -15,10 +15,21 @@ A single-user, noncommercial, read-only technical-discussion reading aid for a n
 
 ## Run the offline demonstration
 
+Run these commands from the Git repository root. Python 3 is required; there
+are no dependencies to install.
+
 ```sh
-python -m src.monitor sample_data.json
-python -m unittest discover -s tests
+python3 -m src.monitor sample_data.json
+python3 -m unittest discover -s tests -v
 ```
+
+Input must be a JSON array of objects with a string `subreddit`. Items outside
+the allowed communities are ignored. In-scope items require non-empty string
+`title`, `url`, and `created_utc` fields; `body` is an optional string. Use
+consistent UTC ISO 8601 timestamps as shown in the sample: ties are sorted by
+timestamp text in ascending order. Each keyword scores once when it appears
+anywhere in the title or body, ignoring case. Invalid input produces an error
+on stderr and a nonzero exit status.
 
 ## Proposed live integration: NOT IMPLEMENTED
 
