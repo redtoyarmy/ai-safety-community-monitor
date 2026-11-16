@@ -1,0 +1,87 @@
+{
+  "imports": [
+    {
+      "id": "dd96404f552fdae41036c526167688c7dd2d06a428a712b95cbad11081bf8e3b",
+      "source": "MITRE ATLAS",
+      "version": "2026.10",
+      "sha256": "ac41ee9f99a47084ba5fdfc77ae83a28687e12390240fffeb37df7914ffe142d",
+      "source_url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/f56c1468731d6428e5bf875263b4643b46d67437/dist/v6/ATLAS-2026.10.yaml",
+      "license": "Apache-2.0",
+      "imported_at": "2026-11-16T00:33:49.813840+00:00",
+      "details": {
+        "format_version": "6.1.0",
+        "revision": "f56c1468731d6428e5bf875263b4643b46d67437",
+        "attribution": "Copyright 2021\u20132026 MITRE",
+        "license_url": "https://github.com/mitre-atlas/atlas-data/blob/f56c1468731d6428e5bf875263b4643b46d67437/LICENSE",
+        "coverage": "All tactics and techniques; original references retained. No case-study report text imported."
+      }
+    },
+    {
+      "id": "8aa41a9417407fe620d31f922c00ac0b2b22f7cccfd21f99d61b3e373265f0f4",
+      "source": "AIID page 1668",
+      "version": "2026-11-16",
+      "sha256": "eb5b0dd50f034afce62a36d28f371600f915362b06ccf8e35d29cee73f3d0178",
+      "source_url": "https://incidentdatabase.ai/page-data/cite/1668/page-data.json",
+      "license": "CC-BY-SA-4.0",
+      "imported_at": "2026-11-16T00:33:49.828443+00:00",
+      "details": {
+        "terms": "https://incidentdatabase.ai/terms-of-use/",
+        "attribution": "Responsible AI Collaborative and AIID contributors; see per-incident editors/report submitters",
+        "coverage": "Selected official page metadata, NOT a complete database snapshot",
+        "excluded": [
+          "reports.text",
+          "report descriptions",
+          "submissions",
+          "media",
+          "internal account IDs",
+          "narrative classification attributes"
+        ]
+      }
+    },
+    {
+      "id": "eea21249855d3f460a5199cd54613a55a83b8a29d70e19f4e42c9c7c03bf99a8",
+      "source": "AIID page 1828",
+      "version": "2026-11-16",
+      "sha256": "fb938973f1abadb013a8da0086456e7586b02b1ba901c1fbee01d37e23b6c5eb",
+      "source_url": "https://incidentdatabase.ai/page-data/cite/1828/page-data.json",
+      "license": "CC-BY-SA-4.0",
+      "imported_at": "2026-11-16T00:33:49.833576+00:00",
+      "details": {
+        "terms": "https://incidentdatabase.ai/terms-of-use/",
+        "attribution": "Responsible AI Collaborative and AIID contributors; see per-incident editors/report submitters",
+        "coverage": "Selected official page metadata, NOT a complete database snapshot",
+        "excluded": [
+          "reports.text",
+          "report descriptions",
+          "submissions",
+          "media",
+          "internal account IDs",
+          "narrative classification attributes"
+        ]
+      }
+    },
+    {
+      "id": "bd60b99131798573de53adfcd3e3169c086fb135aa4614617c629c63bd8035d1",
+      "source": "AIID page 1",
+      "version": "2026-11-16",
+      "sha256": "31cb9a0147c975532bf299fb4fa8d3c27fd424576faf8661926654ebbb095e52",
+      "source_url": "https://incidentdatabase.ai/page-data/cite/1/page-data.json",
+      "license": "CC-BY-SA-4.0",
+      "imported_at": "2026-11-16T00:33:49.839807+00:00",
+      "details": {
+        "terms": "https://incidentdatabase.ai/terms-of-use/",
+        "attribution": "Responsible AI Collaborative and AIID contributors; see per-incident editors/report submitters",
+        "coverage": "Selected official page metadata, NOT a complete database snapshot",
+        "excluded": [
+          "reports.text",
+          "report descriptions",
+          "submissions",
+          "media",
+          "internal account IDs",
+          "narrative classification attributes"
+        ]
+      }
+    }
+  ],
+  "bulk_download_status": "Official 2026-11-09 archive and Excel export both HTTP 403. Bulk coverage unavailable; page subset used."
+}

@@ -1,0 +1,6 @@
+{
+  "retention_threshold": 15,
+  "investigation_threshold": 40,
+  "escalation_threshold": 70,
+  "max_references": 20
+}

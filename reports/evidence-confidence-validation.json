@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-11-16T00:54:07.001223+00:00",
+  "tests_passed": 162,
+  "baseline_tests": 149,
+  "test_command": ".venv/bin/python -m unittest discover -s tests",
+  "database_tables": {
+    "findings": {
+      "rows": 184,
+      "unchanged": true
+    },
+    "runs": {
+      "rows": 5,
+      "unchanged": true
+    },
+    "coordination_incidents": {
+      "rows": 1,
+      "unchanged": true
+    },
+    "communication_channels": {
+      "rows": 73,
+      "unchanged": true
+    },
+    "coordination_evidence": {
+      "rows": 105,
+      "unchanged": true
+    },
+    "coordination_indicators": {
+      "rows": 20,
+      "unchanged": true
+    },
+    "coordination_timeline": {
+      "rows": 8,
+      "unchanged": true
+    },
+    "coordination_reviews": {
+      "rows": 0,
+      "unchanged": true
+    },
+    "coordination_scans": {
+      "rows": 8,
+      "unchanged": true
+    },
+    "covert_messages": {
+      "rows": 41,
+      "unchanged": true
+    },
+    "covert_glossary": {
+      "rows": 23,
+      "unchanged": true
+    },
+    "covert_analysis_runs": {
+      "rows": 8,
+      "unchanged": true
+    },
+    "early_meta": {
+      "rows": 2,
+      "unchanged": true
+    },
+    "early_leads": {
+      "rows": 88,
+      "unchanged": true
+    },
+    "early_history": {
+      "rows": 263,
+      "unchanged": true
+    },
+    "early_observations": {
+      "rows": 173,
+      "unchanged": true
+    },
+    "early_scans": {
+      "rows": 4,
+      "unchanged": true
+    },
+    "early_channels": {
+      "rows": 20,
+      "unchanged": true
+    }
+  },
+  "integrity": "ok",
+  "backup": "data/backups/before-confidence-chart-cc048d03cfd34aabae190ac75917dabf.sqlite3",
+  "no_database_migration_or_reassessment": true,
+  "stored_findings": 184,
+  "retention_urgency_regression": "All 24 existing synthetic cases unchanged",
+  "review_scope": "Current Overview top 10; no separate export file supplied",
+  "original_legacy_confidence_values": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "displayed_confidence": "Not evaluated for all 10",
+  "current_version": "exploratory-1.2",
+  "historical_assessments_preserved": true,
+  "changes_committed": false,
+  "pushed": false,
+  "deployed": false,
+  "monitoring_scheduled": false,
+  "paid_services": false
+}

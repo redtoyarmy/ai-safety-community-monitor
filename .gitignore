@@ -31,3 +31,10 @@ __pycache__/
 venv/
 env/
 ENV/
+
+# Local dashboard runtime and analyst material
+*.scan.lock
+data/backups/
+data/local-*.json
+data/local-*.log
+.streamlit/secrets.toml

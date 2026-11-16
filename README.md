@@ -156,3 +156,45 @@ python3 -m src.detection_evaluation --external /path/to/steganographic_collusion
 
 These commands are offline and do not alter the stored research records. The external
 corpus must match the pinned provenance manifest; its text is not bundled in Git.
+
+## Milestone 3D: local interactive intelligence dashboard
+
+The Streamlit workbench reads the existing research database and maintains a
+separate exploratory investigation ledger. Low-confidence leads remain visible;
+potential consequence and evidence confidence are shown separately. Research-review
+assessments, historical benchmarks and synthetic evaluations remain distinct.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -m streamlit run dashboard/app.py --server.address 127.0.0.1
+```
+
+Open **http://localhost:8501**. Use **Run research scan**, select authorized sources
+and bounds, check the explicit network confirmation, then run. Refreshes do not
+collect data. The interface supports filtering, investigation details, audit notes,
+dismiss/defer/promote/reopen actions, reference graphs and source coverage.
+
+See the [operating guide](docs/EXPLORATORY_DASHBOARD.md),
+[early-warning report](reports/exploratory-early-warning.md) and
+[synthetic regression evaluation](reports/exploratory-evaluation.json).
+New tables are preceded by a private database backup; original research records
+are preserved. No model training, deployment, scheduled monitoring or paid service
+is enabled. Increased retention is not demonstrated real-world detection recall.
+
+### Milestone 3E: threat intelligence and stateful correlation
+
+Four local dashboard views add Coordination Explorer, MITRE ATLAS Threat Map,
+Historical Incident Comparison and Incident Evolution Timeline. ATLAS 2026.10 is
+pinned and read-only upstream; AIID metadata/classifications live in a separate
+reference database with licensing exclusions enforced. The official AIID bulk
+exports returned HTTP 403, so current coverage is explicitly limited to three
+selected official records.
+
+Run `.venv/bin/python -m src.stateful_correlation` for a bounded offline update,
+then `.venv/bin/python -m src.stateful_evaluation` for equal-workload experiments.
+See [implementation and licensing](docs/THREAT_INTELLIGENCE.md) and
+[measured results](reports/stateful-correlation-evaluation.md). Correlation does
+not infer ownership from style, recover speculative messages, or establish
+malicious intent. No validated real-world detection improvement is claimed.

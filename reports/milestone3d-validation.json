@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-16T00:16:22.231600+00:00",
+  "original_findings_preserved": 180,
+  "current_research_records": 184,
+  "unchanged_legacy_tables": [
+    "coordination_incidents",
+    "communication_channels",
+    "coordination_evidence",
+    "coordination_indicators",
+    "coordination_timeline",
+    "coordination_reviews",
+    "coordination_scans",
+    "covert_messages",
+    "covert_glossary",
+    "covert_analysis_runs"
+  ],
+  "original_runs_preserved": true,
+  "integrity_check": "ok",
+  "m3c_knowledge_provenance_evaluation_unchanged": true,
+  "external_corpus_hash_unchanged": true,
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests",
+    "tests_run": 126,
+    "passed": true,
+    "verified_at": "2026-11-16T00:20:40.043375+00:00"
+  },
+  "legacy_reports_rendered_on_isolated_copy": true,
+  "streamlit_version": "1.67.0",
+  "dashboard_url": "http://localhost:8501",
+  "bind": "127.0.0.1:8501",
+  "local_checkpoint": "5bd8af2aaf65e7a8345e55467a5f753cfc8fb760",
+  "milestone3d_committed": false
+}

@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-11-16T00:44:09.167528+00:00",
+  "baseline_tables": {
+    "findings": {
+      "before_rows": 184,
+      "current_rows": 184,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "runs": {
+      "before_rows": 4,
+      "current_rows": 5,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": false
+    },
+    "coordination_incidents": {
+      "before_rows": 1,
+      "current_rows": 1,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "communication_channels": {
+      "before_rows": 73,
+      "current_rows": 73,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "coordination_evidence": {
+      "before_rows": 105,
+      "current_rows": 105,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "coordination_indicators": {
+      "before_rows": 20,
+      "current_rows": 20,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "coordination_timeline": {
+      "before_rows": 8,
+      "current_rows": 8,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "coordination_reviews": {
+      "before_rows": 0,
+      "current_rows": 0,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "coordination_scans": {
+      "before_rows": 8,
+      "current_rows": 8,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "covert_messages": {
+      "before_rows": 41,
+      "current_rows": 41,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "covert_glossary": {
+      "before_rows": 23,
+      "current_rows": 23,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "covert_analysis_runs": {
+      "before_rows": 8,
+      "current_rows": 8,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "early_meta": {
+      "before_rows": 2,
+      "current_rows": 2,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "early_leads": {
+      "before_rows": 88,
+      "current_rows": 88,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": false
+    },
+    "early_history": {
+      "before_rows": 263,
+      "current_rows": 263,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": true
+    },
+    "early_observations": {
+      "before_rows": 153,
+      "current_rows": 173,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": false
+    },
+    "early_scans": {
+      "before_rows": 3,
+      "current_rows": 4,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": false
+    },
+    "early_channels": {
+      "before_rows": 20,
+      "current_rows": 20,
+      "original_content_preserved": true,
+      "byte_equivalent_rows": false
+    }
+  },
+  "integrity": {
+    "live-research.sqlite3": "ok",
+    "threat-reference.sqlite3": "ok",
+    "live-research-correlation.sqlite3": "ok",
+    "backups/before-m3e.sqlite3": "ok"
+  },
+  "tests": 149,
+  "tests_passed": true,
+  "baseline_tests": 126,
+  "original_180_preserved_field_for_field": true,
+  "all_184_current_findings_preserved_field_for_field": true,
+  "backup": "data/backups/before-m3e.sqlite3",
+  "concurrent_scan": {
+    "id": "6ffffc82bcc1455eacc0d455aec0f950",
+    "started_at": "2026-11-16T00:31:32.208053+00:00",
+    "requests": 2,
+    "added_observations": 20,
+    "changes": "Logged scan appended run/observations, refreshed 8 lead retrieval/last_seen timestamps and 5 channel last_seen timestamps. No findings, assessments, reviewer decisions or histories lost."
+  },
+  "dashboard": "http://localhost:8501/",
+  "binding": "127.0.0.1",
+  "four_views_runtime_verified": true,
+  "milestone_committed": false,
+  "pushed": false,
+  "paid_calls": 0,
+  "trained": false,
+  "scheduled": false,
+  "bulk_aiid_download": "403; three-record official page fallback; production archive adapter validation pending"
+}

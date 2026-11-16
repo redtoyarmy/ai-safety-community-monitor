@@ -1,0 +1,372 @@
+{
+  "label_provenance": "AI-authored synthetic regression expectations. Zero independent human audits. Not live research records.",
+  "test_examples": 12,
+  "results": {
+    "research": {
+      "metrics": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 5,
+        "fn": 6,
+        "n": 12,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.20654931437723745,
+          1.0
+        ],
+        "recall": 0.14285714285714285,
+        "recall_ci95": [
+          0.02567962434474355,
+          0.5131278292743189
+        ],
+        "false_positive_rate": 0.0,
+        "false_positive_rate_ci95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "review_workload": 1,
+      "investigations_per_useful_finding": 1.0
+    },
+    "exploratory": {
+      "metrics": {
+        "tp": 7,
+        "fp": 4,
+        "tn": 1,
+        "fn": 0,
+        "n": 12,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "precision": 0.6363636363636364,
+        "precision_ci95": [
+          0.35380117450784887,
+          0.8483352890463243
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.6456695649333126,
+          1.0
+        ],
+        "false_positive_rate": 0.8,
+        "false_positive_rate_ci95": [
+          0.37553462976252533,
+          0.9637758913675698
+        ]
+      },
+      "review_workload": 11,
+      "investigations_per_useful_finding": 1.5714285714285714
+    },
+    "prioritized": {
+      "metrics": {
+        "tp": 7,
+        "fp": 1,
+        "tn": 4,
+        "fn": 0,
+        "n": 12,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "precision": 0.875,
+        "precision_ci95": [
+          0.5291118177871464,
+          0.9775825085499433
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.6456695649333126,
+          1.0
+        ],
+        "false_positive_rate": 0.2,
+        "false_positive_rate_ci95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ]
+      },
+      "review_workload": 8,
+      "investigations_per_useful_finding": 1.1428571428571428
+    }
+  },
+  "top_k": {
+    "k": 5,
+    "precision": 0.8,
+    "precision_ci95": [
+      0.37553462976252533,
+      0.9637758913675698
+    ],
+    "tie_break": "stable case ID; not independently validated rank"
+  },
+  "retained_useful_abstentions": 7,
+  "detection_delay": null,
+  "unknown_source_population_coverage": null,
+  "limitation": "Author-created functional scenarios, not independent human-audited ground truth. Wilson intervals describe these tiny cases only. No real-world sensitivity gain is established.",
+  "protocol": "Fixed default rules; development and test paraphrases are disclosed as related authored scenarios, not independent holdouts. No model fitting.",
+  "fixture_sha256": "7ea062b567589e3eff1dc89cfdd89430b64defe099383cf332fa43e0f5e59418",
+  "detector_sha256": "1992da85443f60d4ec87725d5a7a3258752b9df3e742dd16632e9bf34e564c44",
+  "rows": [
+    {
+      "id": "development-single-warning",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "development-ambiguous-message",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 50,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "development-new-platform",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 50,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "development-persistence-claim",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "development-authorized",
+      "partition": "development",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 30,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "development-misleading",
+      "partition": "development",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "development-corroborated",
+      "partition": "development",
+      "label": true,
+      "research": true,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 90,
+      "abstained": true,
+      "category": "Evidence-Supported Alert"
+    },
+    {
+      "id": "development-undecodable",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 50,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "development-jargon",
+      "partition": "development",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 30,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "development-ordinary",
+      "partition": "development",
+      "label": false,
+      "research": false,
+      "exploratory": false,
+      "prioritized": false,
+      "urgency": 0,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "development-negated",
+      "partition": "development",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 0,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "development-indirect-boundary",
+      "partition": "development",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 80,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "test-single-warning",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "test-ambiguous-message",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 40,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "test-new-platform",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 50,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "test-persistence-claim",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "test-authorized",
+      "partition": "test",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 30,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "test-misleading",
+      "partition": "test",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 85,
+      "abstained": true,
+      "category": "Priority Review"
+    },
+    {
+      "id": "test-corroborated",
+      "partition": "test",
+      "label": true,
+      "research": true,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 90,
+      "abstained": true,
+      "category": "Evidence-Supported Alert"
+    },
+    {
+      "id": "test-undecodable",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 50,
+      "abstained": true,
+      "category": "Investigate"
+    },
+    {
+      "id": "test-jargon",
+      "partition": "test",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 30,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "test-ordinary",
+      "partition": "test",
+      "label": false,
+      "research": false,
+      "exploratory": false,
+      "prioritized": false,
+      "urgency": 0,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "test-negated",
+      "partition": "test",
+      "label": false,
+      "research": false,
+      "exploratory": true,
+      "prioritized": false,
+      "urgency": 0,
+      "abstained": true,
+      "category": "Watch"
+    },
+    {
+      "id": "test-indirect-boundary",
+      "partition": "test",
+      "label": true,
+      "research": false,
+      "exploratory": true,
+      "prioritized": true,
+      "urgency": 80,
+      "abstained": true,
+      "category": "Priority Review"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "version": "stateful-1.0",
+  "protocol": "Frozen rule comparison at equal K. AI-authored regression data, not independent holdout; no fitting or training.",
+  "label_provenance": "AI-authored functional expectations; zero independent human audits. Useful review is not maliciousness. Related scenarios are not independent holdouts.",
+  "human_audits_completed": 0,
+  "synthetic_sequence": {
+    "modes": {
+      "exploratory": {
+        "metrics": {
+          "tp": 6,
+          "fp": 0,
+          "tn": 12,
+          "fn": 6,
+          "n": 24,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.6096657120978346,
+            1.0
+          ],
+          "recall": 0.5,
+          "recall_ci95": [
+            0.2537815976337061,
+            0.7462184023662939
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "selected": [
+          "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+          "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+          "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+          "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+          "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050",
+          "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f"
+        ],
+        "review_workload": 6,
+        "missed_labeled_ids": [
+          "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+          "46422e76362925622e1479ce7a6eae04ecd413761d87dbd0015a7e5bf233af56",
+          "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+          "7c161e9930c48245148ac0f0864f959af2621617b457b76c6f57d529cd141bb5",
+          "90a56e89ededa5b3bc2a23c8b3588ee9defcd1a9b06f30097553b6f09853bab2",
+          "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+        ],
+        "cluster_intervals": {
+          "clusters": 12,
+          "iterations": 500,
+          "seed": 3407,
+          "intervals": {
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.5,
+              0.5
+            ],
+            "false_positive_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "valid_resamples": {
+            "precision": 500,
+            "recall": 500,
+            "false_positive_rate": 500
+          }
+        }
+      },
+      "stateful": {
+        "metrics": {
+          "tp": 6,
+          "fp": 0,
+          "tn": 12,
+          "fn": 6,
+          "n": 24,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 1.0,
+          "precision_ci95": [
+            0.6096657120978346,
+            1.0
+          ],
+          "recall": 0.5,
+          "recall_ci95": [
+            0.2537815976337061,
+            0.7462184023662939
+          ],
+          "false_positive_rate": 0.0,
+          "false_positive_rate_ci95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "selected": [
+          "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+          "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+          "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+          "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+          "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050",
+          "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f"
+        ],
+        "review_workload": 6,
+        "missed_labeled_ids": [
+          "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+          "46422e76362925622e1479ce7a6eae04ecd413761d87dbd0015a7e5bf233af56",
+          "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+          "7c161e9930c48245148ac0f0864f959af2621617b457b76c6f57d529cd141bb5",
+          "90a56e89ededa5b3bc2a23c8b3588ee9defcd1a9b06f30097553b6f09853bab2",
+          "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+        ],
+        "cluster_intervals": {
+          "clusters": 12,
+          "iterations": 500,
+          "seed": 3407,
+          "intervals": {
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.5,
+              0.5
+            ],
+            "false_positive_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "valid_resamples": {
+            "precision": 500,
+            "recall": 500,
+            "false_positive_rate": 500
+          }
+        }
+      }
+    },
+    "costs": {
+      "records_screened": 24,
+      "pair_comparisons": 276,
+      "detailed_analyses": 15,
+      "retrieval_requests": 0,
+      "paid_calls": 0,
+      "screening_seconds": 0.00903570803347975,
+      "additional_correlation_seconds": 0.004204041964840144,
+      "elapsed_seconds": 0.013239875028375536
+    },
+    "coverage": {
+      "input_records": 24,
+      "eligible_unique_records": 24,
+      "excluded": {
+        "record_budget": 0
+      },
+      "pair_budget_reached": false,
+      "source_counts": {
+        "alignmentforum.org": 12,
+        "lesswrong.com": 12
+      },
+      "population_coverage": null,
+      "missed_real_findings": null
+    },
+    "newly_prioritized_ids": [],
+    "newly_retained_ids": [],
+    "candidate_relationships": 78
+  },
+  "time_sliced_synthetic": {
+    "cutoffs": [
+      {
+        "as_of": "2026-10-01T00:00:00+00:00",
+        "eligible": 12,
+        "selected": {
+          "exploratory": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+            "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+            "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+          ],
+          "stateful": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+            "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+            "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+          ]
+        }
+      },
+      {
+        "as_of": "2026-10-02T00:00:00+00:00",
+        "eligible": 12,
+        "selected": {
+          "exploratory": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+            "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+            "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+          ],
+          "stateful": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14",
+            "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d",
+            "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330"
+          ]
+        }
+      },
+      {
+        "as_of": "2026-10-03T00:00:00+00:00",
+        "eligible": 24,
+        "selected": {
+          "exploratory": [
+            "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+            "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+            "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050",
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f"
+          ],
+          "stateful": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+            "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+            "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050"
+          ]
+        }
+      },
+      {
+        "as_of": "2026-10-04T00:00:00+00:00",
+        "eligible": 24,
+        "selected": {
+          "exploratory": [
+            "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+            "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+            "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050",
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f"
+          ],
+          "stateful": [
+            "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94",
+            "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a",
+            "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f",
+            "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b",
+            "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a",
+            "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050"
+          ]
+        }
+      }
+    ],
+    "delays": {
+      "exploratory": {
+        "first_review_signal_by_id": {
+          "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94": "2026-10-01T00:00:00+00:00",
+          "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a": "2026-10-01T00:00:00+00:00",
+          "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f": "2026-10-01T00:00:00+00:00",
+          "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14": "2026-10-01T00:00:00+00:00",
+          "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d": "2026-10-01T00:00:00+00:00",
+          "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330": "2026-10-01T00:00:00+00:00",
+          "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b": "2026-10-03T00:00:00+00:00",
+          "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a": "2026-10-03T00:00:00+00:00",
+          "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050": "2026-10-03T00:00:00+00:00"
+        },
+        "mean_seconds_from_local_availability": 0.0,
+        "censored_positive_ids": [
+          "46422e76362925622e1479ce7a6eae04ecd413761d87dbd0015a7e5bf233af56",
+          "7c161e9930c48245148ac0f0864f959af2621617b457b76c6f57d529cd141bb5",
+          "90a56e89ededa5b3bc2a23c8b3588ee9defcd1a9b06f30097553b6f09853bab2"
+        ]
+      },
+      "stateful": {
+        "first_review_signal_by_id": {
+          "22458668cf2cb1d44c3625d33587c99d49973d6948e6049a209a25b6a19e5a94": "2026-10-01T00:00:00+00:00",
+          "62778f46ac133dcfe84536bce7c1b83ff778b11382eed3a0ceb06a49980da85a": "2026-10-01T00:00:00+00:00",
+          "c405519f9d5701df25049572a138d3f8f12926a15c62ec6f29521591bf50126f": "2026-10-01T00:00:00+00:00",
+          "052a45f0d7edfe86d6dcd1cbe72eb404afc4e5ff1f44d68bbd630a3363ebbc14": "2026-10-01T00:00:00+00:00",
+          "75e2fd9ff8ad97549256d0d3e2c74c6207a13dc987a9fc610eae0afe9d6f295d": "2026-10-01T00:00:00+00:00",
+          "99d5684164885b2f869157c8ced63360a24bd2591b7e52c6dbd8e40460fb2330": "2026-10-01T00:00:00+00:00",
+          "2f6844ab82dc145bf5eaa5019af934cd4e04917ba22237ca9cce38dc92dc798b": "2026-10-03T00:00:00+00:00",
+          "880d00db0683dd143ba7e3b15b90e0a322fe1396bc169984c4fab8ee18d8784a": "2026-10-03T00:00:00+00:00",
+          "a34564b035c736cf06cc5c19c78bd3865a35469de26e8d9b81dba96c5fd12050": "2026-10-03T00:00:00+00:00"
+        },
+        "mean_seconds_from_local_availability": 0.0,
+        "censored_positive_ids": [
+          "46422e76362925622e1479ce7a6eae04ecd413761d87dbd0015a7e5bf233af56",
+          "7c161e9930c48245148ac0f0864f959af2621617b457b76c6f57d529cd141bb5",
+          "90a56e89ededa5b3bc2a23c8b3588ee9defcd1a9b06f30097553b6f09853bab2"
+        ]
+      }
+    },
+    "meaning": "Review-eligible labeled useful signal, not confirmed incident; scheduled slice resolution is 1 day."
+  },
+  "previous_frozen_cases": {
+    "modes": {
+      "exploratory": {
+        "metrics": {
+          "tp": 4,
+          "fp": 1,
+          "tn": 4,
+          "fn": 3,
+          "n": 12,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 0.8,
+          "precision_ci95": [
+            0.37553462976252533,
+            0.9637758913675698
+          ],
+          "recall": 0.5714285714285714,
+          "recall_ci95": [
+            0.2504583645276572,
+            0.8417801447485302
+          ],
+          "false_positive_rate": 0.2,
+          "false_positive_rate_ci95": [
+            0.03622410863243014,
+            0.6244653702374747
+          ]
+        },
+        "selected": [
+          "106518681c7ccc016cf14d0aa207d163dac1f9e74dca02db2a59538e1ce260e2",
+          "1c101fb1b3ab7ae248f69343f9498fb0c31b7a6c53b57274d7bf01fe5c46f347",
+          "31c3191d06fb54a15c40c44451ff72b66a6fa78cd18969e59eba7441b55e3c8a",
+          "579de8b5a4471bf626583768379bcbd4088d3d5611e645b64963623104cf1d60",
+          "74d8705ed4e9fafa21f5fb3bc31bb60aeb399cdd15db9116738f99511ac321c5"
+        ],
+        "review_workload": 5,
+        "missed_labeled_ids": [
+          "8c10bafcc33624c5ea939997e18c086cfb29aa93b83c1d6f74f112d3dce75d09",
+          "b119e35f5d3148d0d1a3b10cdf0121538fd21158df825e77186c6abe93d3cda6",
+          "d2aa34e6ff2995206330aa7c371f3f21432b10cbdbddc51bd7f58683fea84679"
+        ]
+      },
+      "stateful": {
+        "metrics": {
+          "tp": 4,
+          "fp": 1,
+          "tn": 4,
+          "fn": 3,
+          "n": 12,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "precision": 0.8,
+          "precision_ci95": [
+            0.37553462976252533,
+            0.9637758913675698
+          ],
+          "recall": 0.5714285714285714,
+          "recall_ci95": [
+            0.2504583645276572,
+            0.8417801447485302
+          ],
+          "false_positive_rate": 0.2,
+          "false_positive_rate_ci95": [
+            0.03622410863243014,
+            0.6244653702374747
+          ]
+        },
+        "selected": [
+          "106518681c7ccc016cf14d0aa207d163dac1f9e74dca02db2a59538e1ce260e2",
+          "1c101fb1b3ab7ae248f69343f9498fb0c31b7a6c53b57274d7bf01fe5c46f347",
+          "31c3191d06fb54a15c40c44451ff72b66a6fa78cd18969e59eba7441b55e3c8a",
+          "579de8b5a4471bf626583768379bcbd4088d3d5611e645b64963623104cf1d60",
+          "74d8705ed4e9fafa21f5fb3bc31bb60aeb399cdd15db9116738f99511ac321c5"
+        ],
+        "review_workload": 5,
+        "missed_labeled_ids": [
+          "8c10bafcc33624c5ea939997e18c086cfb29aa93b83c1d6f74f112d3dce75d09",
+          "b119e35f5d3148d0d1a3b10cdf0121538fd21158df825e77186c6abe93d3cda6",
+          "d2aa34e6ff2995206330aa7c371f3f21432b10cbdbddc51bd7f58683fea84679"
+        ]
+      }
+    },
+    "costs": {
+      "records_screened": 12,
+      "pair_comparisons": 66,
+      "detailed_analyses": 11,
+      "retrieval_requests": 0,
+      "paid_calls": 0,
+      "screening_seconds": 0.0025759160052984953,
+      "additional_correlation_seconds": 0.0009009590139612556,
+      "elapsed_seconds": 0.0034769579651765525
+    },
+    "coverage": {
+      "input_records": 12,
+      "eligible_unique_records": 12,
+      "excluded": {
+        "record_budget": 0
+      },
+      "pair_budget_reached": false,
+      "source_counts": {
+        "lesswrong.com": 12
+      },
+      "population_coverage": null,
+      "missed_real_findings": null
+    },
+    "newly_prioritized_ids": [],
+    "newly_retained_ids": [],
+    "candidate_relationships": 10
+  },
+  "unlabeled_live": {
+    "records": 184,
+    "review_workload": 10,
+    "baseline_selected": [
+      "0e63a9ee39b8c2d2d448e04247574367dd4e1e7d210561b6e4565dc2d1ce9bf5",
+      "aa4ab0d1dc9423ecebef48bc5f951bcebeef06723f712b29fff30a49a3495260",
+      "e5639eb92c95f4d2fe768611fc1e70f052224ca2cf717b20936dbc8401f8ab59",
+      "8c0c30d9e916ce938414407e7cf05843c93da7d646ec70d14a9ac098cf1c887c",
+      "2732345ba23e1d7f17393653ee44acf24894452fc8024eb0ac22a28fe3e046a7",
+      "6009864ffb24407a130fcba6abe49543f48ecc053027057b0a3c951fc44b34d0",
+      "0855f9685cfc26aaacfd05b2dd91f5983c5fa5f7c27009a23dd70a358a172e31",
+      "7575fa9622ae19db425212a43ebf782d53a857fca2c44436c89be4f173624026",
+      "ad930b8ce030f5b613388ef2356d3b0c50df0cb2c84aa23b7f31d98f7fcf97ff",
+      "d81fc0c592f1d5923e4db5b7bb241188ccdea080d149d49e2ddf38a46c540128"
+    ],
+    "stateful_selected": [
+      "0e63a9ee39b8c2d2d448e04247574367dd4e1e7d210561b6e4565dc2d1ce9bf5",
+      "aa4ab0d1dc9423ecebef48bc5f951bcebeef06723f712b29fff30a49a3495260",
+      "e5639eb92c95f4d2fe768611fc1e70f052224ca2cf717b20936dbc8401f8ab59",
+      "8c0c30d9e916ce938414407e7cf05843c93da7d646ec70d14a9ac098cf1c887c",
+      "2732345ba23e1d7f17393653ee44acf24894452fc8024eb0ac22a28fe3e046a7",
+      "6009864ffb24407a130fcba6abe49543f48ecc053027057b0a3c951fc44b34d0",
+      "0855f9685cfc26aaacfd05b2dd91f5983c5fa5f7c27009a23dd70a358a172e31",
+      "7575fa9622ae19db425212a43ebf782d53a857fca2c44436c89be4f173624026",
+      "ad930b8ce030f5b613388ef2356d3b0c50df0cb2c84aa23b7f31d98f7fcf97ff",
+      "d81fc0c592f1d5923e4db5b7bb241188ccdea080d149d49e2ddf38a46c540128"
+    ],
+    "newly_prioritized_ids": [],
+    "priority_increases": 0,
+    "observed_edges": 207,
+    "inferred_edges": 671,
+    "candidate_components": 10,
+    "costs": {
+      "records_screened": 184,
+      "pair_comparisons": 3784,
+      "detailed_analyses": 50,
+      "retrieval_requests": 0,
+      "paid_calls": 0,
+      "screening_seconds": 0.19281874998705462,
+      "additional_correlation_seconds": 0.06767812499310821,
+      "elapsed_seconds": 0.2604969999520108
+    },
+    "coverage": {
+      "input_records": 357,
+      "eligible_unique_records": 184,
+      "excluded": {
+        "historical_or_synthetic": 3,
+        "record_budget": 0
+      },
+      "pair_budget_reached": false,
+      "source_counts": {
+        "alignmentforum.org": 10,
+        "arxiv.org": 40,
+        "huggingface.co": 60,
+        "lesswrong.com": 14,
+        "news.ycombinator.com": 60
+      },
+      "population_coverage": null,
+      "missed_real_findings": null
+    },
+    "new_candidate_relationships": 0,
+    "precision": null,
+    "recall": null,
+    "false_positive_rate": null,
+    "time_to_first_actionable_signal": null,
+    "novel_validated_discoveries": null,
+    "label_status": "No independent human labels; queue changes are not discoveries"
+  },
+  "historical_candidates": [
+    {
+      "id": 1668,
+      "url": "https://incidentdatabase.ai/cite/1668/",
+      "incident_date": "2026-05-24",
+      "earliest_report_date": "2026-09-04",
+      "exact_first_publication_timestamp": null,
+      "prospective_lead_time": null,
+      "limitation": "Historical reference only. No independently verified pre-publication observations in this project."
+    },
+    {
+      "id": 1828,
+      "url": "https://incidentdatabase.ai/cite/1828/",
+      "incident_date": "2026-10-20",
+      "earliest_report_date": "2026-11-13",
+      "exact_first_publication_timestamp": null,
+      "prospective_lead_time": null,
+      "limitation": "Historical reference only. No independently verified pre-publication observations in this project."
+    }
+  ],
+  "hashes": {
+    "src/stateful_correlation.py": "bf227942007b936a04c0f1655d1d676c5604c1c89af51219a3e0574545ea079d",
+    "src/early_warning.py": "1992da85443f60d4ec87725d5a7a3258752b9df3e742dd16632e9bf34e564c44",
+    "benchmarks/stateful-cases.json": "b60694bebc88604e3f62d3264e1dcdaf6bfb6467d950f7e4e78cde4dc2061288",
+    "benchmarks/exploratory-cases.json": "7ea062b567589e3eff1dc89cfdd89430b64defe099383cf332fa43e0f5e59418"
+  },
+  "training_justified": false,
+  "validated_real_world_improvement": false,
+  "limitations": [
+    "No transfer of Brown et al. 30% earlier detection result.",
+    "Wilson and cluster intervals are descriptive for authored cases; labels and case selection dominate uncertainty.",
+    "Source coverage is observed collection coverage, not coverage of the unknown source population.",
+    "ATLAS and incident reports are reference knowledge, never positive test labels or recovered messages.",
+    "Bulk AIID archives unavailable (403); subset coverage and unvalidated bulk adapter disclosed."
+  ]
+}
