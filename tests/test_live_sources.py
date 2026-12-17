@@ -82,6 +82,45 @@ class LiveSourceIntegrationTests(unittest.TestCase):
             self.assertEqual(connection.call_args.args[1], '8.8.8.8')
             self.assertEqual(sleep.call_args.args[0], 3)
 
+    def test_arxiv_throttle_requires_a_domain_boundary(self):
+        cases = {
+            'arxiv.org': 3,
+            'export.arxiv.org': 3,
+            'rss.export.arxiv.org': 3,
+            'ARXIV.ORG': 3,
+            'arxiv.org.': 3,
+            'notarxiv.org': 1,
+            'fake-arxiv.org': 1,
+            'arxiv.org.example.test': 1,
+            'example.test': 1,
+            'fake-arxiv.org.': 1,
+        }
+        with patch('src.access.socket.getaddrinfo', return_value=[(0,0,0,'',('8.8.8.8',443))]), patch('src.access._PinnedHTTPS') as connection, patch('src.access.time.sleep') as sleep, patch('src.access.time.monotonic', return_value=100):
+            connection.return_value.getresponse.return_value.status = 200
+            connection.return_value.getresponse.return_value.read.return_value = b'data'
+            for host, expected_delay in cases.items():
+                with self.subTest(host=host):
+                    transport = Transport(delay=1)
+                    transport.get(f'https://{host}/first')
+                    transport.get(f'https://{host}/second')
+                    sleep.assert_called_with(expected_delay)
+
+    def test_arxiv_throttle_shares_trailing_dot_alias(self):
+        with patch('src.access.socket.getaddrinfo', return_value=[(0,0,0,'',('8.8.8.8',443))]), patch('src.access._PinnedHTTPS') as connection, patch('src.access.time.sleep') as sleep, patch('src.access.time.monotonic', return_value=100):
+            connection.return_value.getresponse.return_value.status = 200
+            connection.return_value.getresponse.return_value.read.return_value = b'data'
+            transport = Transport(delay=0)
+            transport.get('https://arxiv.org/first')
+            transport.get('https://ARXIV.ORG./second')
+            sleep.assert_called_with(3)
+
+    def test_malformed_urls_rejected_before_dns(self):
+        with patch('src.access.socket.getaddrinfo') as dns:
+            for url in ('https://', 'https://user@arxiv.org/', 'https://arxiv.org:invalid/'):
+                with self.subTest(url=url), self.assertRaises(ValueError):
+                    Transport().get(url)
+            dns.assert_not_called()
+
     def test_source_audit_persistence_and_no_search_false_alarm(self):
         config = load_config()
         url = 'https://www.lesswrong.com/feed.xml'
