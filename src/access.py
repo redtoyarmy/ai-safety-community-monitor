@@ -60,11 +60,15 @@ class Transport:
             addresses = {entry[4][0] for entry in socket.getaddrinfo(p.hostname, 443, type=socket.SOCK_STREAM)}
             if not addresses or any(not ipaddress.ip_address(a).is_global for a in addresses):
                 raise Inaccessible('Non-public address blocked')
-            host_delay = 3 if p.hostname.endswith('arxiv.org') else self.delay
+            # Match domain labels, not arbitrary hostname suffixes. A trailing DNS
+            # root dot identifies the same host and must share its throttle state.
+            hostname = p.hostname.lower().rstrip('.')
+            is_arxiv = hostname == 'arxiv.org' or hostname.endswith('.arxiv.org')
+            host_delay = 3 if is_arxiv else self.delay
             time.sleep(max(0, self.delay - (time.monotonic() - self.last_request),
-                           host_delay - (time.monotonic() - self.host_requests.get(p.hostname, 0))))
+                           host_delay - (time.monotonic() - self.host_requests.get(hostname, 0))))
             self.last_request = time.monotonic()
-            self.host_requests[p.hostname] = self.last_request
+            self.host_requests[hostname] = self.last_request
             connection = _PinnedHTTPS(p.hostname, sorted(addresses, key=lambda a: (ipaddress.ip_address(a).version, a))[0], self.timeout)
             try:
                 target = p.path or '/'
